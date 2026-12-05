@@ -1,0 +1,24 @@
+---
+/**
+ * Guest quotes from content/reviews.yml for this page (`pages:`), up to three. Only quotes
+ * marked `approved: true` are shown (all of them on /reviews/); the block is left out when there are none. No review or
+ * rating markup in the schema (see src/lib/schema.ts). Quotes are in English, so on Bangla
+ * pages they carry lang="en".
+ */
+import { readYaml, site, googleRating } from '../lib/content';
+interface Props { page?: string; locale?: 'en' | 'bn' }
+const { page = 'home', locale = 'en' } = Astro.props;
+type Quote = { text: string; source: string; pages?: string[]; approved?: boolean };
+const quotes = ((readYaml('content/reviews.yml').quotes || []) as Quote[])
+  .filter((quote) => quote.approved === true)
+  .filter((quote) => page === 'reviews' || (quote.pages || ['home']).includes(page))
+  .slice(0, page === 'reviews' ? undefined : 3);
+const bn = locale === 'bn';
+---
+{quotes.length > 0 && <section class="quotes">
+<h2 class="h2">{bn ? 'অতিথিরা যা বলেছেন' : 'What guests say'}</h2>
+<ul class="guide">
+{quotes.map((quote) => <li lang={bn ? 'en' : undefined}><b>“{quote.text}”</b><span>{quote.source}</span></li>)}
+</ul>
+<p class="note"><a href={site.maps} data-ev="reviews" rel="noopener noreferrer">{googleRating(locale)}</a>{page !== 'reviews' && <> · <a href="/reviews/">{bn ? 'আরও রিভিউ' : 'More guest reviews'}</a></>}</p>
+</section>}

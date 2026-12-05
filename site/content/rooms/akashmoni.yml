@@ -1,0 +1,22 @@
+slug: akashmoni
+order: 1
+title: AkashMoni Cottage
+# Proposed Bangla, not yet checked against the cottage sign. Leave title_bn empty until it is.
+title_bn: ""
+title_bn_pending: আকাশমণি
+kind: Family cottage
+line: Newest family cottage · 2 bedrooms
+line_bn: সবচেয়ে নতুন পারিবারিক কটেজ · ২টি বেডরুম
+price_bdt: 20000
+extra_adult_bdt: 2500
+size_m2: 18
+photo: akash
+alt: AkashMoni Cottage
+seo_title: "AkashMoni Family Cottage, BDT 20,000 | Barnochata"
+seo_description: "Our newest cottage, in the quietest, greenest corner of the resort: 2 bedrooms, balcony and veranda, four meals included. BDT 20,000 a night."
+facts:
+  - 2 bedrooms
+  - Garden view
+  - 18 m²
+  - Extra adult BDT 2,500 (up to 2)
+body: Our newest cottage sits in one of the greenest, quietest corners of the resort. There are two bedrooms (one en-suite, one with a shared bathroom), a private balcony and a front veranda that's good for watching birds in the morning.

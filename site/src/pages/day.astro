@@ -1,0 +1,82 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Book from '../components/Book.astro';
+import Reviews from '../components/Reviews.astro';
+import { day, photo, taka, site, pageWa, heroPreload } from '../lib/content';
+import { crumbs, dayOffers, faqSchema } from '../lib/schema';
+import { fill, rich } from '../lib/i18n';
+const lawn = photo('lawn');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Day packages', path: '/day/' }];
+const wa = pageWa('day');
+const faqs = (day.faqs as { q: string; a: string }[]).map((item) => ({ q: item.q, a: fill(item.a, 'en') }));
+---
+<Layout
+  ogPhoto="lawn"
+  title={day.seo_title}
+  description={day.seo_description}
+  path="/day/"
+  preload={heroPreload(lawn)}
+  jsonld={[crumbs(trail), dayOffers([
+    { name: day.grounds_only.label, price: day.grounds_only.price_bdt, unit: 'per person', note: day.grounds_only.note },
+    ...day.rooms.map((room: { name: string; price_bdt: number; note: string }) => ({ name: `Day room: ${room.name}`, price: room.price_bdt, note: room.note })),
+    ...day.group.map((row: { name: string; price_bdt: number; note: string }) => ({ name: `Group day: ${row.name}`, price: row.price_bdt, unit: 'per person', note: row.note })),
+  ]), faqSchema(faqs)]}
+  wa={wa}
+>
+<Hero photo={lawn} alt="The lawn under tall trees, beside a paved garden path" short trail={trail} enquire={wa}>
+<h1 class="stair"><span class="kw">Day-long package resort · Ashulia, Savar</span> Day-long packages near Dhaka</h1>
+<p class="cap hero-price">From {taka(day.grounds_only.price_bdt)} a person · {site.day_hours}, every day</p>
+</Hero>
+<section>
+<p class="after">{day.intro}</p>
+<p class="after" lang="bn">{site.day_bn}</p>
+<p class="after">Hours {site.day_hours}, every day. These prices are for a day visit, not an overnight stay.</p>
+<p class="after" lang="bn">{day.summary_bn}</p>
+<h2 class="h2">What's included</h2>
+<ul class="guide">
+{day.includes.map((item: string) => <li><b>{item}</b></li>)}
+</ul>
+<p class="after" lang="bn">{day.includes_bn}</p>
+<h2 class="h2">Day-long prices</h2>
+<ol class="tl">
+<li><strong class="t">{taka(day.grounds_only.price_bdt)}</strong><div><b>{day.grounds_only.label}</b><span>{day.grounds_only.unit}. {day.grounds_only.note}.</span></div></li>
+{day.rooms.map((room: { name: string; price_bdt: number; note: string }) => (
+<li><strong class="t">{taka(room.price_bdt)}</strong><div><b>{room.name}</b><span>{room.note}</span></div></li>
+))}
+</ol>
+<p class="after" lang="bn">{day.prices_bn}</p>
+<p class="note">Extra bedding: up to 2 extra adults at {taka(day.extra_bedding_bdt)} each. {site.child_note}</p>
+<h2 class="h2">Group day</h2>
+<p class="after">Same inclusions as the day-long package. {day.corporate} See <a href="/corporate/">corporate day outs</a> and <a href="/picnic/">picnics and groups</a>.</p>
+<ol class="tl">
+{day.group.map((row: { name: string; price_bdt: number; note: string }) => (
+<li><strong class="t">{taka(row.price_bdt)}</strong><div><b>{row.name}</b><span>{row.note}</span></div></li>
+))}
+</ol>
+<p class="after" lang="bn">{day.group_bn}</p>
+<h2 class="h2">Children and couples</h2>
+<ul class="guide">
+<li><b>Children</b><span>Under 3 free; ages 3–10 get 20% off.</span></li>
+<li><b>Couples</b><span>{site.couples_note}</span></li>
+<li><b>Deposit</b><span>A {site.deposit_percent}% deposit by bKash holds the date. <a href="/policies/">Deposit and cancellation</a>.</span></li>
+</ul>
+<p class="after" lang="bn">{site.child_bn}</p>
+<p class="after" lang="bn">{site.couples_bn}</p>
+<h2 class="h2" id="faq">Day-long questions</h2>
+<div class="faq">
+{(day.faqs as { q: string; a: string }[]).map((item) => (
+<details>
+<summary>{item.q}</summary>
+<p set:html={rich(item.a, 'en')} />
+</details>
+))}
+</div>
+<p class="note">More answers on <a href="/faq/">questions guests ask</a>.</p>
+</section>
+<Reviews page="day" />
+<Book wa={wa} subject="Day package enquiry — Barnochata">
+<h2 class="h2">Book a day</h2>
+<p class="after">Tell us the date and how many adults and children.</p>
+</Book>
+</Layout>

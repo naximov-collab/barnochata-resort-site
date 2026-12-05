@@ -1,0 +1,32 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Book from '../components/Book.astro';
+import { site, photo, homeWa, heroPreload } from '../lib/content';
+import { resortSchema, crumbs } from '../lib/schema';
+const pool = photo('pool');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Book', path: '/contact/' }];
+---
+<Layout
+  title="Book Barnochata Resort, Savar | WhatsApp, Call & Email"
+  description={`Book on WhatsApp ${site.whatsapp_display}. Day-long packages ${site.day_hours} from BDT 999, overnight stays from BDT ${site.price_from.toLocaleString('en-GB')}. 50% deposit by bKash. Yarpur, Zirabo, Savar.`}
+  path="/contact/"
+  preload={heroPreload(pool)}
+  jsonld={[resortSchema(false), crumbs(trail)]}
+>
+<Hero photo={pool} alt="The pool under tall trees at Barnochata" short trail={trail}>
+<h1 class="stair"><span class="kw">Book Barnochata Resort · WhatsApp or call</span> Book a stay or a day</h1>
+</Hero>
+<section>
+<ol class="steps">
+<li>WhatsApp us your dates and how many adults and children.</li>
+<li>We confirm which cottage, room or package is free.</li>
+<li>Pay a {site.deposit_percent}% deposit by bKash (merchant {site.bkash}) or in person to hold your date. The balance can be paid at the resort, where cards are accepted.</li>
+</ol>
+<p class="note">Write in Bangla or English. <a href="/policies/">Deposit, cancellation, children and couples</a>. <a href="/faq/">Questions</a>. <a href="/day/">Day packages</a>. <a href="/location/">Directions</a>.</p>
+<p class="note">Phones, {site.phone_hours}: <a href={`tel:${site.call_primary_e164}`}>{site.call_primary_display}</a> and <a href={`tel:${site.call_backup_e164}`}>{site.call_backup_display}</a>.</p>
+</section>
+<Book wa={homeWa} subject="Booking enquiry — Barnochata">
+<h2 class="h2">Message us</h2>
+</Book>
+</Layout>

@@ -1,0 +1,82 @@
+---
+import Layout from '../../components/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import CottageImg from '../../components/CottageImg.astro';
+import DesktopImg from '../../components/DesktopImg.astro';
+import Book from '../../components/Book.astro';
+import Lightbox from '../../components/Lightbox.astro';
+import { rooms, roomWa, bdt, photo, site, siblings, roomGallery, roomDetails, heroPreload, type Room } from '../../lib/content';
+import { desktopLightbox, desktopSet } from '../../lib/desktop';
+import { roomSchema, crumbs } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return rooms.map((room) => ({ params: { slug: room.slug }, props: { room } }));
+}
+
+interface Props { room: Room }
+const { room } = Astro.props;
+const img = photo(room.photo);
+const others = siblings(room.slug, rooms.length - 1);
+const wa = roomWa(room.title);
+const photos = roomGallery(room.slug);
+const details = roomDetails(room.slug);
+const lead = photos.slice(0, 6);
+const more = photos.slice(6);
+const photoAlt = (item: { alt?: string }) => item.alt || room.alt;
+const trail = [
+  { name: 'Home', path: '/' },
+  { name: 'Stay', path: '/stay/' },
+  { name: room.title, path: `/stay/${room.slug}/` },
+];
+---
+<Layout
+  title={room.seo_title}
+  ogPhoto={room.photo}
+  description={room.seo_description}
+  path={`/stay/${room.slug}/`}
+  wa={wa}
+  rail={bdt(room.price_bdt) + ' · four meals'}
+  railSmall="This cottage"
+  preload={heroPreload(img)}
+  jsonld={[
+    roomSchema(room),
+    crumbs(trail),
+  ]}
+>
+<Hero photo={img} alt={{ shornali: 'Shornali cottage and its garden', sreenagor: 'Wooden stairs and a balcony at Sreenagor Kothir', mitali: 'The path beside Mitali Rooms' }[room.slug] || room.alt} short trail={trail} enquire={wa}>
+<h1 class="stair"><span class="kw">{room.kind} · Barnochata Resort near Dhaka</span> {room.title}{room.title_bn ? <span lang="bn"> {room.title_bn}</span> : null}</h1>
+</Hero>
+<section>
+<p class="price">{bdt(room.price_bdt)}</p>
+<p class="after">{room.body}</p>
+<p class="after">Welcome drinks and 4 meals are included (breakfast, lunch, evening snacks, BBQ dinner).</p>
+{lead.length > 0 && <div class="strip">
+{lead.map((item) => <a href={`/i/r/${item.id}.avif`} data-desktop={desktopLightbox(desktopSet('room', item.id))}><DesktopImg alt={photoAlt(item)} fallback={{ src: `/i/r/${item.id}.webp`, w: item.w, h: item.h, avif: `/i/r/${item.id}.avif`, avifW: item.sw || item.w, avifH: item.sh || item.h, webp: `/i/r/${item.id}.webp` }} variants={desktopSet('room', item.id)?.variants} mobileMax={desktopSet('room', item.id)?.mobileMax ?? item.w} sizes="(min-width:900px) 220px, 42vw" loading="lazy" /></a>)}
+</div>}
+{more.length > 0 && <details class="more"><summary>More photos ({more.length})</summary><div class="strip">
+{more.map((item) => <a href={`/i/r/${item.id}.avif`} data-desktop={desktopLightbox(desktopSet('room', item.id))}><DesktopImg alt={photoAlt(item)} fallback={{ src: `/i/r/${item.id}.webp`, w: item.w, h: item.h, avif: `/i/r/${item.id}.avif`, avifW: item.sw || item.w, avifH: item.sh || item.h, webp: `/i/r/${item.id}.webp` }} variants={desktopSet('room', item.id)?.variants} mobileMax={desktopSet('room', item.id)?.mobileMax ?? item.w} sizes="(min-width:900px) 220px, 42vw" loading="lazy" /></a>)}
+</div></details>}
+{details && <h2 class="h2">Room details</h2>}
+{details && <ul class="spec">
+{details.spec.map((row) => <li><b>{row.label}</b><span>{row.value}</span></li>)}
+</ul>}
+{details && <ul class="chips">
+{details.amenities.map((item) => <li>{item}</li>)}
+</ul>}
+<p class="note">{site.service_note} {site.child_note} Check-in {site.check_in}, check-out {site.check_out}. No smoking in rooms. <a href="/policies/">Booking, deposit and cancellation</a>.</p>
+{details && <details><summary>More about this cottage</summary><p class="after">{details.more}</p></details>}
+<p class="note" lang="bn">এই কটেজটি বুক করতে হোয়াটসঅ্যাপে মেসেজ করুন।</p>
+</section>
+<Lightbox />
+<Book wa={wa} subject={`Booking enquiry — ${room.title}`}>
+<h2 class="h2">Book this cottage</h2>
+</Book>
+<section>
+<h2 class="h2">Other cottages</h2>
+<ol class="index sibs">
+{others.map((other) => (
+<li><a href={`/stay/${other.slug}/`}><span class="n">{String(other.order).padStart(2, '0')}</span><span class="nm">{other.list_title || other.title}{other.title_bn ? <> <span lang="bn">{other.title_bn}</span></> : null}<small>{other.line}</small><span class="pr">{bdt(other.price_bdt)}</span></span><CottageImg photo={photo(other.photo)} alt={other.alt} /></a></li>
+))}
+</ol>
+</section>
+</Layout>

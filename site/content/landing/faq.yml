@@ -1,0 +1,144 @@
+# /faq/ and /bn/faq/. The FAQPage schema is built from every faq block on the page.
+# Day-long price questions live on /day/ (content/day.yml faqs), not here, so no question
+# is marked up on two pages. Policies (deposit, cancellation) stay on /policies/.
+# Facts from the owner, 16 Nov 2026: no alcohol, pets or outside food; pool unsupervised, open in
+# the daytime; extra beds and cots on request; couples show marriage certificate or NID;
+# about 40 minutes from central Dhaka; guests can come straight to the resort.
+photo: forest
+og: forest
+en:
+  title: "Questions About Barnochata Resort | Prices, Rules, Booking"
+  description: "Answers on meals, check-in, children, couples, house rules, payment and getting to Barnochata Resort in Zirabo, Ashulia, 40 minutes from Dhaka."
+  crumb: Questions
+  kw: "Barnochata Resort · questions and answers"
+  h1: Questions guests ask
+  alt: The pool and tall trees at Barnochata
+  subject: "Question — Barnochata"
+  wa: "আসসালামু আলাইকুম, I have a question about Barnochata."
+  blocks:
+    - p: "Day-long prices and what a day visit includes are answered on the [day-long packages page](/day/)."
+    - h2: Staying the night
+    - faq:
+        - q: How much does a night cost?
+          a: "From {stay_from} to {stay_to} a night for the cottage, with welcome drinks and four meals. VAT included, 5% service charge extra. [See the cottages](/stay/)."
+        - q: Are meals included?
+          a: "Yes. Every overnight stay includes welcome drinks, breakfast, lunch, evening snacks and a barbecue dinner."
+        - q: What are check-in and check-out times?
+          a: "Check-in is {check_in} and check-out is {check_out}."
+        - q: Do you arrange airport pick-up?
+          a: "Yes, on request for staying guests. Ask when you book."
+    - h2: Children and families
+    - faq:
+        - q: How much do children pay?
+          a: "Children under 3 are free. Ages 3–10 get 20% off, on every stay and every day package."
+        - q: Is the pool safe for children?
+          a: "The main pool slopes gently to 1.2 m, and there is a separate shallow pool for small children. The pool is open in the daytime and is not supervised, so please keep children with you."
+        - q: Can we get an extra bed or a cot?
+          a: "Yes, extra beds and cots are available on request. Please contact us when you book. [Family stays](/family/)."
+    - h2: Couples
+    - faq:
+        - q: What do couples need to bring?
+          a: "Couples must show a marriage certificate or NID at check-in. [Stays for couples](/couples/)."
+    - h2: House rules
+    - faq:
+        - q: Can we bring outside food?
+          a: "No. Outside food is not allowed. Meals are part of every package."
+        - q: Is alcohol allowed?
+          a: "No, alcohol is not allowed."
+        - q: Can we bring pets?
+          a: "No, pets are not allowed."
+        - q: Is smoking allowed?
+          a: "Not in the rooms."
+    - h2: Booking and payment
+    - faq:
+        - q: How do I book?
+          a: "WhatsApp us your dates and how many adults and children. We confirm what is free, and a {deposit} deposit by bKash (merchant {bkash}) or in person holds the date."
+        - q: How can I pay?
+          a: "The deposit is by bKash or in person. The balance can be paid at the resort in cash or by credit or debit card."
+        - q: What if I cancel?
+          a: "Cancel 7 days or more before your visit and the whole deposit is refunded. Between 7 days and 72 hours before, 80% is refunded. Less than 72 hours before, there is no refund. [Booking and cancellation](/policies/)."
+        - q: Do you reply in Bangla?
+          a: "Yes, write to us in Bangla or English."
+    - h2: Groups
+    - faq:
+        - q: Can you host our office day out?
+          a: "Yes, for groups of up to 200 people, with covered seating for 300, playing fields and meals. [Corporate day outs](/corporate/)."
+        - q: Do you take picnic groups?
+          a: "Yes, for picnic groups of up to 50 people. [Picnics and groups](/picnic/)."
+    - h2: Getting here
+    - faq:
+        - q: How far is Barnochata from Dhaka?
+          a: "About 40 minutes from central Dhaka, and less from Hazrat Shahjalal Airport, depending on traffic. [Directions](/location/)."
+        - q: Can we come by CNG or ride-hailing?
+          a: "Yes. Cars, CNGs and ride-hailing cars can bring you straight to the resort. There is parking for cars and buses."
+  book:
+    h2: Ask us anything else
+    p: "Message us on WhatsApp or call, {phone_hours}."
+bn:
+  title: "বর্ণচ্ছটা রিসোর্ট: প্রশ্নোত্তর | দাম, নিয়ম, বুকিং"
+  description: "খাবার, চেক-ইন, শিশু, দম্পতি, নিয়মকানুন, পেমেন্ট আর যাতায়াত নিয়ে প্রশ্নের উত্তর। জিরাবো, আশুলিয়া, ঢাকা থেকে প্রায় ৪০ মিনিট।"
+  crumb: প্রশ্নোত্তর
+  kw: "বর্ণচ্ছটা রিসোর্ট · প্রশ্নোত্তর"
+  h1: অতিথিরা যা জানতে চান
+  alt: বর্ণচ্ছটার সুইমিং পুল আর উঁচু গাছ
+  subject: "Question — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্ট নিয়ে একটি প্রশ্ন ছিল।"
+  blocks:
+    - p: "ডে-লং প্যাকেজের দাম আর দিনের প্যাকেজে কী কী থাকে, তার উত্তর আছে [ডে-লং প্যাকেজের পাতায়](/bn/day/)।"
+    - h2: রাতে থাকা
+    - faq:
+        - q: এক রাতের খরচ কত?
+          a: "কটেজভেদে প্রতি রাত {stay_from} থেকে {stay_to}, ওয়েলকাম ড্রিংক আর চার বেলার খাবারসহ। দাম ভ্যাটসহ; ৫% সার্ভিস চার্জ আলাদা। [কটেজগুলো দেখুন](/bn/stay/)।"
+        - q: খাবার কি দামের মধ্যে আছে?
+          a: "হ্যাঁ। প্রতিটি রাতের প্যাকেজে থাকছে ওয়েলকাম ড্রিংক, সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর রাতে বারবিকিউ।"
+        - q: চেক-ইন আর চেক-আউটের সময় কখন?
+          a: "চেক-ইন {check_in}, চেক-আউট {check_out}।"
+        - q: বিমানবন্দর থেকে আনা-নেওয়ার ব্যবস্থা আছে?
+          a: "হ্যাঁ, রাতে থাকার অতিথিদের জন্য অনুরোধে। বুকিংয়ের সময় জানিয়ে দিন।"
+    - h2: শিশু ও পরিবার
+    - faq:
+        - q: শিশুদের জন্য কত দিতে হয়?
+          a: "৩ বছরের কম বয়সী শিশুদের জন্য কোনো চার্জ নেই। ৩ থেকে ১০ বছর বয়সীদের জন্য ২০% ছাড়, রাতে থাকা ও সব ডে-লং প্যাকেজে।"
+        - q: শিশুদের জন্য সুইমিং পুল কি নিরাপদ?
+          a: "মূল পুলটি ধীরে ধীরে ১.২ মিটার পর্যন্ত গভীর, আর ছোটদের জন্য আলাদা অগভীর পুল আছে। পুল দিনের বেলা খোলা থাকে, তবে দেখভালের জন্য কেউ থাকেন না, তাই শিশুদের সবসময় সঙ্গে রাখুন।"
+        - q: বাড়তি বিছানা বা শিশুদের খাট পাওয়া যাবে?
+          a: "হ্যাঁ, অনুরোধে বাড়তি বিছানা ও শিশুদের খাট পাওয়া যায়। বুকিংয়ের সময় জানিয়ে দিন। [পরিবার নিয়ে থাকা](/bn/family/)।"
+    - h2: দম্পতি
+    - faq:
+        - q: দম্পতিদের কী কাগজপত্র আনতে হবে?
+          a: "চেক-ইনের সময় দম্পতিদের বিবাহের সনদ অথবা জাতীয় পরিচয়পত্র (এনআইডি) দেখাতে হবে। [দম্পতিদের জন্য](/bn/couples/)।"
+    - h2: নিয়মকানুন
+    - faq:
+        - q: বাইরের খাবার আনা যাবে?
+          a: "না, বাইরের খাবার আনা যাবে না। প্রতিটি প্যাকেজেই খাবার থাকছে।"
+        - q: অ্যালকোহল কি অনুমোদিত?
+          a: "না, অ্যালকোহল আনা যাবে না।"
+        - q: পোষা প্রাণী আনা যাবে?
+          a: "না, পোষা প্রাণী আনা যাবে না।"
+        - q: ধূমপান করা যাবে?
+          a: "রুমের ভেতরে ধূমপান করা যাবে না।"
+    - h2: বুকিং ও পেমেন্ট
+    - faq:
+        - q: কীভাবে বুক করব?
+          a: "হোয়াটসঅ্যাপে তারিখ আর কতজন প্রাপ্তবয়স্ক ও শিশু আসবেন জানান। আমরা জানিয়ে দেব কী খালি আছে; তারিখ নিশ্চিত করতে {deposit} অগ্রিম দিতে হয়, বিকাশে (মার্চেন্ট {bkash}) অথবা সরাসরি রিসোর্টে।"
+        - q: কীভাবে পেমেন্ট করা যায়?
+          a: "অগ্রিম দেওয়া যায় বিকাশে অথবা সরাসরি। বাকি টাকা রিসোর্টে নগদে অথবা ক্রেডিট বা ডেবিট কার্ডে দেওয়া যায়।"
+        - q: বুকিং বাতিল করলে কী হবে?
+          a: "আসার ৭ দিন বা তার আগে বাতিল করলে পুরো অগ্রিম ফেরত। ৭ দিনের কম কিন্তু অন্তত ৭২ ঘণ্টা আগে বাতিল করলে ৮০% ফেরত। ৭২ ঘণ্টার কম সময় আগে বাতিল করলে কিছু ফেরত হবে না। [বুকিং ও বাতিলের নিয়ম](/policies/)।"
+        - q: বাংলায় কথা বলা যাবে?
+          a: "অবশ্যই, বাংলা বা ইংরেজি, যেকোনো ভাষায় লিখুন।"
+    - h2: দলবেঁধে আসা
+    - faq:
+        - q: অফিসের ডে-আউট আয়োজন করা যাবে?
+          a: "হ্যাঁ, ২০০ জন পর্যন্ত দলের জন্য; ৩০০ জন বসার মতো ছাউনি, খেলার মাঠ আর খাবারসহ। [কর্পোরেট ডে-আউট](/bn/corporate/)।"
+        - q: পিকনিকের দল নেন?
+          a: "হ্যাঁ, ৫০ জন পর্যন্ত পিকনিকের দল। [পিকনিক ও গ্রুপ](/bn/picnic/)।"
+    - h2: যাতায়াত
+    - faq:
+        - q: ঢাকা থেকে বর্ণচ্ছটা কত দূর?
+          a: "যানজটভেদে ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিট, আর হযরত শাহজালাল বিমানবন্দর থেকে আরও কম। [পথনির্দেশ](/bn/location/)।"
+        - q: সিএনজি বা রাইড শেয়ারিংয়ে আসা যাবে?
+          a: "হ্যাঁ। গাড়ি, সিএনজি বা রাইড শেয়ারিংয়ের গাড়িতে সরাসরি রিসোর্টে আসতে পারেন। গাড়ি ও বাস রাখার জায়গা আছে।"
+  book:
+    h2: আরও কিছু জানতে চান?
+    p: "হোয়াটসঅ্যাপে মেসেজ করুন অথবা কল করুন, {phone_hours}।"

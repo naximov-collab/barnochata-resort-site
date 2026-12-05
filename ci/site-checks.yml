@@ -1,0 +1,80 @@
+name: Site checks
+
+# Builds the Astro site in site/ and runs its checks and Playwright tests.
+# GUESS: runs on a push to any branch and on every pull request, as asked.
+# A branch with an open PR therefore runs twice; narrow `push` to `main`
+# if that gets noisy.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# A newer push to the same branch cancels the run still going for it.
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v5
+
+      # GUESS: Node 22, the version the site was last checked with. The repo pins none.
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Page checks (size budget, banned words, titles)
+        run: npm run check
+
+      # GUESS: all four browser projects from playwright.config.ts (Chromium runs the
+      # full suite; WebKit iPhone 13 / SE and Firefox run the smoke tests).
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium webkit firefox
+
+      # The runner's default sans font is DejaVu Sans, which is much wider than the
+      # fonts real visitors get (Roboto, San Francisco, Segoe UI). With it, the
+      # "Deposit" tile on the home page overflows a 320px screen by 6px and two
+      # layout tests fail. Point the default sans font at Liberation Sans (Arial
+      # widths, installed with the Playwright deps) so the layout tests measure
+      # something close to a real phone.
+      - name: Use a phone-like default font
+        run: |
+          mkdir -p ~/.config/fontconfig
+          cat > ~/.config/fontconfig/fonts.conf <<'XML'
+          <?xml version="1.0"?>
+          <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+          <fontconfig>
+            <alias binding="strong"><family>sans-serif</family><prefer><family>Liberation Sans</family></prefer></alias>
+            <alias binding="strong"><family>system-ui</family><prefer><family>Liberation Sans</family></prefer></alias>
+          </fontconfig>
+          XML
+          fc-match system-ui
+
+      - name: Playwright tests
+        run: npx playwright test
+
+      - name: Keep test output when tests fail
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-test-results
+          path: site/test-results/
+          retention-days: 7
+          if-no-files-found: ignore

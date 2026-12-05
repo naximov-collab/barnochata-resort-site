@@ -1,0 +1,20 @@
+# /reviews/ (English only: the quotes are in English). Written for "Barnochata resort reviews"
+# (about 1,000 impressions a year at position 2.6 with no page of our own). Shows every approved
+# quote in content/reviews.yml (src/components/Reviews.astro) and the Google rating from site.yml.
+photo: banyan
+og: banyan
+en:
+  title: "Barnochata Resort Reviews | Stays and Day-Long Visits"
+  description: "What guests say about Barnochata Resort in Zirabo, Ashulia: the food, the cottages, the grounds and day-long visits. {rating}."
+  crumb: Reviews
+  kw: "Barnochata Resort reviews · {rating}"
+  h1: Guest reviews
+  alt: The old banyan shading the lawn
+  subject: "Booking enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to book at Barnochata.\nDates: ____\nGuests: __ adults, __ children\nName:"
+  blocks:
+    - p: "Barnochata is a ten-acre garden resort in Zirabo, Ashulia (Savar), about 40 minutes from central Dhaka. These are guests' own words from Google reviews of overnight stays and day-long visits, shortened where marked."
+    - map: Read every review on Google
+  book:
+    h2: Come and see for yourself
+    p: "[Cottages](/stay/), [day-long packages](/day/) and [every price](/prices/)."

@@ -1,0 +1,58 @@
+# /couples/ and /bn/couples/. Fact from the owner, 16 Nov 2026: couples show a marriage certificate
+# or NID at check-in. Alcohol and pets are not allowed.
+photo: banalota
+og: banalota
+en:
+  title: "Couples Resort near Dhaka from {stay_from_bdt} | Barnochata"
+  description: "Garden cottages for two, 40 minutes from Dhaka. Stays from {stay_from} a night with four meals, day rooms from {day_room_from}. Marriage certificate or NID required."
+  crumb: Couples
+  kw: "Resort near Dhaka for couples · Ashulia, Savar"
+  h1: A quiet stay for two
+  alt: Banalota Sheen cottage
+  subject: "Couples stay enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to book a cottage for two at Barnochata.\nDates: ____ to ____\nName:"
+  blocks:
+    - p: "Cottages set apart in a ten-acre garden, with the pool, the lake and a kitchen that cooks Bangla favourites. About 40 minutes from central Dhaka."
+    - h2: Cottages for two
+    - rooms: [nilanjona, banalota, sreenagor, mitali]
+    - note: "Every overnight stay includes welcome drinks and four meals: breakfast, lunch, evening snacks and a barbecue dinner. VAT included, 5% service charge extra. [All cottages](/stay/)."
+    - h2: Good to know
+    - list:
+        - b: Bring your documents
+          s: "Couples must show a marriage certificate or NID at check-in."
+        - b: Check-in and check-out
+          s: "Check-in {check_in}, check-out {check_out}."
+        - b: Just for the day, or on a budget
+          s: "Day use of a room from {day_room_from}, {hours}, or the grounds and pool from {grounds} a person. [Every price](/prices/)."
+        - b: House rules
+          s: "No smoking in the rooms. Alcohol and pets are not allowed."
+  book:
+    h2: Book a stay for two
+    p: "Tell us your dates and we'll tell you which cottages are free."
+bn:
+  title: "ঢাকার কাছে কাপল রিসোর্ট | বর্ণচ্ছটা রিসোর্ট, সাভার"
+  description: "ঢাকা থেকে ৪০ মিনিটে দুজনের জন্য বাগানঘেরা নিরিবিলি কটেজ, চার বেলার খাবারসহ প্রতি রাত {stay_from} থেকে। বিবাহের সনদ অথবা এনআইডি লাগবে।"
+  crumb: দম্পতিদের জন্য
+  kw: "ঢাকার কাছে কাপল রিসোর্ট · আশুলিয়া, সাভার"
+  h1: দুজনের নিরিবিলি ছুটি
+  alt: Banalota Sheen কটেজ
+  subject: "Couples stay enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে দুজনের জন্য একটি কটেজ বুক করতে চাই।\nতারিখ: ____ থেকে ____\nনাম:"
+  blocks:
+    - p: "দশ একরের বাগানের মাঝে একটু আলাদা করে রাখা কটেজ, সঙ্গে সুইমিং পুল, লেক আর বাঙালি খাবারের রান্নাঘর। ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিটের পথ।"
+    - h2: দুজনের জন্য কটেজ
+    - rooms: [nilanjona, banalota, sreenagor, mitali]
+    - note: "প্রতিটি রাতের প্যাকেজে থাকছে ওয়েলকাম ড্রিংক আর চার বেলার খাবার: সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর রাতে বারবিকিউ। দাম ভ্যাটসহ; ৫% সার্ভিস চার্জ আলাদা। [সব কটেজ](/bn/stay/)।"
+    - h2: জেনে রাখুন
+    - list:
+        - b: কাগজপত্র সঙ্গে আনুন
+          s: "চেক-ইনের সময় দম্পতিদের বিবাহের সনদ অথবা জাতীয় পরিচয়পত্র (এনআইডি) দেখাতে হবে।"
+        - b: চেক-ইন ও চেক-আউট
+          s: "চেক-ইন {check_in}, চেক-আউট {check_out}।"
+        - b: শুধু দিনের জন্য, কম খরচে
+          s: "দিনের জন্য রুম {day_room_from} থেকে, {hours}, অথবা শুধু মাঠ ও পুল জনপ্রতি {grounds}। [সব দাম](/bn/prices/)।"
+        - b: নিয়ম
+          s: "রুমে ধূমপান করা যাবে না। অ্যালকোহল আর পোষা প্রাণী আনা যাবে না।"
+  book:
+    h2: দুজনের ছুটি বুক করুন
+    p: "তারিখ জানিয়ে দিন, আমরা জানাব কোন কটেজ খালি আছে।"

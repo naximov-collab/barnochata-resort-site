@@ -1,0 +1,86 @@
+{
+ "forest": {
+  "src": "/og/forest.0e753e3b.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 139211,
+  "from": "masters/desktop/forest-hero-3200w.jpg"
+ },
+ "lawn": {
+  "src": "/og/lawn.7e2120e5.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 149570,
+  "from": "masters/desktop/lawn-hero-2048w.jpg"
+ },
+ "banyan": {
+  "src": "/og/banyan.b2df55fa.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 148265,
+  "from": "masters/desktop/banyan-hero-1536w.jpg"
+ },
+ "library": {
+  "src": "/og/library.5362f254.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 153267,
+  "from": "masters/desktop/library-hero.jpg"
+ },
+ "shornali": {
+  "src": "/og/shornali.ff9504a5.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 174171,
+  "from": "masters/desktop/shornali-hero-2720w.jpg"
+ },
+ "shymoli": {
+  "src": "/og/shymoli.521ce3a3.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 159412,
+  "from": "masters/desktop/shymoli-hero.jpg"
+ },
+ "banalota": {
+  "src": "/og/banalota.c6b3ff33.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 98257,
+  "from": "masters/desktop/banalota-hero.jpg"
+ },
+ "nilanjona": {
+  "src": "/og/nilanjona.0b07f0ed.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 162072,
+  "from": "masters/desktop/nilanjona-hero.jpg"
+ },
+ "sreenagor": {
+  "src": "/og/sreenagor.359a0f83.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 133534,
+  "from": "masters/desktop/sreenagor-hero-1536w.jpg"
+ },
+ "mitali": {
+  "src": "/og/mitali.55c368f6.jpg",
+  "w": 1200,
+  "h": 630,
+  "bytes": 138995,
+  "from": "masters/desktop/mitali-hero-1536w.jpg"
+ },
+ "restaurant": {
+  "src": "/og/restaurant.f80b324f.jpg",
+  "w": 1100,
+  "h": 578,
+  "bytes": 78330,
+  "from": "public/i/restaurant-d.6c0c53e2.webp"
+ },
+ "akash": {
+  "src": "/og/akash.9c654e11.jpg",
+  "w": 733,
+  "h": 385,
+  "bytes": 53378,
+  "from": "public/i/akash-d.57066297.webp"
+ }
+}

@@ -1,0 +1,71 @@
+# Day-long and group prices. Overnight prices live in content/rooms/.
+seo_title: "Day-Long Packages near Dhaka, BDT 999 | Barnochata, Savar"
+seo_description: "Day-long packages 9am–6pm from BDT 999, with welcome drinks, meals, the pool and the playground. Group days from BDT 3,000 a person. Book on WhatsApp."
+intro: "Day-long packages, 9am to 6pm, seven days a week. Made for family days out, friends' get-togethers and office day trips from Dhaka."
+includes:
+  - Welcome drinks and fresh fruit
+  - Breakfast, lunch and afternoon snacks
+  - 90 minutes in the pool
+  - The playground
+grounds_only:
+  label: Grounds and pool only
+  price_bdt: 999
+  unit: per person
+  note: No room
+  label_bn: শুধু মাঠ ও পুল
+  note_bn: জনপ্রতি, রুম ছাড়া
+rooms:
+  - name: Mitali
+    price_bdt: 7500
+    note: Day use of the room
+    name_bn: Mitali Rooms
+    note_bn: দিনের জন্য রুম
+  - name: Shymoli & Dipali
+    price_bdt: 8000
+    note: Pool suites
+    name_bn: Shymoli & Dipali
+    note_bn: পুলের পাশের স্যুট
+  - name: Traditional and modern cottage suites
+    price_bdt: 8500
+    note: Banalota Sheen, Shondha Matoti, Nilanjona and Noyontara
+    name_bn: ঐতিহ্যবাহী ও আধুনিক কটেজ স্যুট
+    note_bn: Banalota Sheen, Shondha Matoti, Nilanjona ও Noyontara
+  - name: Shornali
+    price_bdt: 15000
+    note: For 4 people
+    name_bn: স্বর্ণালী (Shornali)
+    note_bn: ৪ জনের জন্য
+extra_bedding_bdt: 2000
+extra_bedding_note: Up to 2 extra adults
+group:
+  - name: Mitali Rooms
+    price_bdt: 3000
+    note: Per person, up to 10 people per room
+    name_bn: Mitali Rooms
+    note_bn: জনপ্রতি, প্রতি রুমে ১০ জন পর্যন্ত
+  - name: Shornali Private Cottage
+    price_bdt: 3000
+    note: Per person, up to 20 people
+    name_bn: স্বর্ণালী (Shornali)
+    note_bn: জনপ্রতি, ২০ জন পর্যন্ত
+corporate: "Corporate teams: ask about the conference area and the playing fields."
+# Bangla added Nov 2026 (facts already on this page). Needs a native-speaker check.
+summary_bn: "ঢাকার কাছে সাভারের আশুলিয়ায় ডে-লং প্যাকেজ: সকাল ৯টা থেকে সন্ধ্যা ৬টা, সপ্তাহের সাত দিন। রুম ছাড়া শুধু রিসোর্টের মাঠ ও পুল জনপ্রতি ৳৯৯৯, আর দিনের জন্য রুমসহ প্যাকেজ ৳৭,৫০০ থেকে।"
+includes_bn: "প্যাকেজে থাকছে ওয়েলকাম ড্রিংক ও তাজা ফল, সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা, ৯০ মিনিট সুইমিং পুল আর শিশুদের খেলার জায়গা।"
+prices_bn: "ডে-লং প্যাকেজের দাম: রুম ছাড়া শুধু মাঠ ও পুল জনপ্রতি ৳৯৯৯। দিনের জন্য রুমসহ প্যাকেজ: মিতালী ৳৭,৫০০, শ্যামলী ও দীপালি পুল স্যুট ৳৮,০০০, কটেজ স্যুট ৳৮,৫০০, স্বর্ণালী কটেজ (৪ জন) ৳১৫,০০০।"
+group_bn: "গ্রুপ ডে-লং প্যাকেজ জনপ্রতি ৳৩,০০০: একটি রুমে ১০ জন পর্যন্ত, অথবা স্বর্ণালী কটেজে ২০ জন পর্যন্ত।"
+# Questions for /day/ (FAQPage schema). The Bangla page has the same questions in
+# content/landing/day.yml. Placeholders are filled from this file (src/lib/i18n.ts).
+faqs:
+  - q: How much is the day-long package at Barnochata?
+    a: "{grounds} per person for the grounds and the pool, with welcome drinks, breakfast, lunch, afternoon snacks and 90 minutes in the pool. No room. Day use of a room costs {day_room_from} to {day_room_to}."
+  - q: What time does the day-long package start and end?
+    a: "{hours}, seven days a week."
+  - q: Is lunch included in the day-long package?
+    a: "Yes. Breakfast, lunch and afternoon snacks are included, with welcome drinks and fresh fruit. Outside food is not allowed."
+  - q: Can day visitors use the pool?
+    a: "Yes, 90 minutes in the pool is included. The pool is open in the daytime and is not supervised, so please keep children with you."
+  - q: Is there a group price?
+    a: "Yes. A group day with a room is {group} per person: up to 20 people in Shornali, or 10 per Mitali room. For school and student groups, ask us about discounts."
+  - q: Are weekend prices different?
+    a: "For weekend and seasonal prices, please contact us directly."

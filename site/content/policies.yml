@@ -1,0 +1,16 @@
+seo_title: "Booking, Deposit & Cancellation | Barnochata Resort"
+seo_description: "How to book Barnochata: 50% deposit by bKash 01700000004, cancellation windows, children aged 3–10, and the check-in note for couples."
+steps:
+  - WhatsApp us your dates and how many adults and children.
+  - We confirm which cottage, room or package is free.
+  - "Pay a 50% deposit by bKash (merchant 01700000004) or in person to hold your date. The balance can be paid at the resort, where cards are accepted."
+steps_bn: "বুকিং নিশ্চিত করতে ৫০% অগ্রিম দিতে হয়: বিকাশে (মার্চেন্ট ০১৩২৫০৮৩৯৮৪) অথবা সরাসরি রিসোর্টে এসে। বাকি টাকা রিসোর্টে কার্ডেও দেওয়া যায়।"
+cancel:
+  - window: 7 days or more before your visit
+    rule: 100% of the deposit refunded
+  - window: Less than 7 days but at least 72 hours before
+    rule: 80% refunded
+  - window: Less than 72 hours before
+    rule: No refund
+cancel_bn: ৭ দিন বা তার আগে বাতিল করলে পুরো অগ্রিম ফেরত, ৭২ ঘণ্টা আগে পর্যন্ত বাতিল করলে ৮০% ফেরত, আর ৭২ ঘণ্টার কম সময় থাকলে অগ্রিম ফেরত দেওয়া হয় না।
+# The questions moved to content/landing/faq.yml (/faq/) on 16 Nov 2026.

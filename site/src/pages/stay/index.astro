@@ -1,0 +1,46 @@
+---
+import Layout from '../../components/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import CottageImg from '../../components/CottageImg.astro';
+import Book from '../../components/Book.astro';
+import { site, rooms, photo, bdt, homeWa, heroPreload } from '../../lib/content';
+import { crumbs } from '../../lib/schema';
+const forest = photo('forest');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Stay', path: '/stay/' }];
+---
+<Layout
+  ogPhoto="forest"
+  title="Night Stay near Dhaka, Cottages from BDT 10,500 | Barnochata"
+  description="Seven garden cottages and suites in Zirabo, Savar, from BDT 10,500 a night with four meals. Family cottages, pool suites and quiet stays for couples."
+  path="/stay/"
+  preload={heroPreload(forest)}
+  jsonld={[crumbs(trail)]}
+>
+<Hero photo={forest} alt="The pool and tall trees at Barnochata" short trail={trail}>
+<h1 class="stair"><span class="kw">Night stay resort near Dhaka · Ashulia, Savar</span> Cottages &amp; rooms</h1>
+</Hero>
+<section>
+<p class="after">Seven ways to stay, from a whole private cottage to a simple double above the restaurant. Every overnight price includes welcome drinks and four meals (breakfast, lunch, evening snacks and a barbecue dinner) and the run of the pool, lake and gardens.</p>
+<p class="after" lang="bn">{site.stay_list_bn}</p>
+<p class="after" lang="bn">{site.stay_bn}</p>
+<h2 class="h2">Which cottage?</h2>
+<ul class="guide">
+<li><b>Big family or group</b><span><a href="/stay/shornali/">Shornali</a> (whole cottage, 2 double bedrooms, kitchen) or <a href="/stay/akashmoni/">AkashMoni</a> (2 bedrooms).</span></li>
+<li><b>By the pool</b><span><a href="/stay/shymoli-dipali/">Shymoli &amp; Dipali</a>.</span></li>
+<li><b>Couples</b><span><a href="/stay/nilanjona/">Nilanjona &amp; Noyontara</a>, <a href="/stay/banalota/">Banalota Sheen &amp; Shondha Matoti</a>, <a href="/stay/sreenagor/">Sreenagor Kothir</a>.</span></li>
+<li><b>Simple and central</b><span><a href="/stay/mitali/">Mitali Rooms</a>, double or twin.</span></li>
+</ul>
+<p class="note">{site.couples_note} More for <a href="/family/">families</a> and <a href="/couples/">couples</a>.</p>
+<p class="note" lang="bn">{site.couples_bn}</p>
+<ol class="index">
+{rooms.map((room) => (
+<li><a href={`/stay/${room.slug}/`}><span class="n">{String(room.order).padStart(2, '0')}</span><span class="nm">{room.list_title || room.title}{room.title_bn ? <> <span lang="bn">{room.title_bn}</span></> : null}<small>{room.line}</small><span class="pr">{bdt(room.price_bdt)}</span></span><CottageImg photo={photo(room.photo)} alt={room.alt} /></a></li>
+))}
+</ol>
+<p class="note">Check-in {site.check_in} · check-out {site.check_out} · no smoking in rooms · VAT included, 5% service charge extra · children under 3 free, ages 3–10 at 20% off · extra bedding for up to 2 extra adults (BDT 3,000 each; AkashMoni BDT 2,500).</p>
+</section>
+<Book wa={homeWa} subject="Booking enquiry — Barnochata">
+<h2 class="h2">Check availability <span lang="bn">কোন কটেজ খালি আছে জেনে নিন</span></h2>
+<p class="after">Tell us your dates. We'll tell you which cottages are free.</p>
+</Book>
+</Layout>

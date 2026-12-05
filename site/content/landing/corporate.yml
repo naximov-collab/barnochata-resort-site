@@ -1,0 +1,72 @@
+# /corporate/ and /bn/corporate/. Facts from the owner, 16 Nov 2026: day events up to 200 people;
+# open-sided covered area seats up to 300, with space for a screen, sound system and microphones;
+# backup generator; parking for cars and buses; client names may be used.
+# Prices are {placeholders} from day.yml (see src/lib/i18n.ts).
+photo: banyan
+og: banyan
+en:
+  title: "Corporate Day Out near Dhaka | Barnochata Resort, Savar"
+  description: "Office day outs for up to 200 people, 40 minutes from Dhaka: covered seating for 300, playing fields, pool and meals. Packages made for your team."
+  crumb: Corporate day out
+  kw: "Corporate day out near Dhaka · Ashulia, Savar"
+  h1: Office days in the garden
+  alt: The old banyan shading the lawn
+  subject: "Corporate day out enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to plan an office day out at Barnochata.\nDate: ____\nNumber of people: __\nCompany:"
+  blocks:
+    - p: "Office day outs, team days, meetings and festival celebrations for groups of up to 200 people, in a ten-acre garden about 40 minutes from central Dhaka."
+    - h2: What you get
+    - list:
+        - b: Covered seating for 300
+          s: "An open-sided covered area that seats up to 300, with Wi-Fi, projectors and space for a screen, a sound system and microphones."
+        - b: Fields for team games
+          s: "Two large playing fields for cricket, football, volleyball and badminton, shaded by a banyan tree hundreds of years old."
+        - b: The pool and the lake
+          s: "A pool that slopes gently to 1.2 m, a separate shallow pool, and a one-acre lake with a viewing platform."
+        - b: Meals from our kitchen
+          s: "Welcome drinks and fresh fruit, breakfast, lunch and afternoon snacks. [See the menus](/eat/)."
+        - b: Backup generator
+          s: "The resort has its own backup generator."
+        - b: Parking
+          s: "Parking for cars and buses."
+    - h2: A package for your team
+    - p: "Every office day is different, so we put together a package around your date, group size and plans: meeting space, team games, the pool and meals. Message or call us for a quote."
+    - h2: Teams who have come
+    - p: "PRAN-RFL, Unilever, Prime Bank, Meghna Group, Daffodil University, Navana Group, Dutch-Bangla Bank, Bashundhara Group, Walton and Bank Asia."
+    - note: "Also see [the grounds](/grounds/), [picnics and groups](/picnic/) and [questions guests ask](/faq/)."
+  book:
+    h2: Plan your office day
+    p: "Tell us the date, how many people are coming and what you need: a meeting, team games or both."
+bn:
+  title: "ঢাকার কাছে কর্পোরেট ডে-আউট | বর্ণচ্ছটা রিসোর্ট, সাভার"
+  description: "ঢাকা থেকে ৪০ মিনিটে, ২০০ জন পর্যন্ত অফিসের ডে-আউট: ৩০০ জনের বসার ছাউনি, খেলার মাঠ, সুইমিং পুল আর খাবার। আপনার দলের জন্য সাজানো প্যাকেজ।"
+  crumb: কর্পোরেট ডে-আউট
+  kw: "ঢাকার কাছে কর্পোরেট ডে-আউট · আশুলিয়া, সাভার"
+  h1: বাগানে অফিসের একটি দিন
+  alt: মাঠে ছায়া দিচ্ছে পুরোনো বটগাছ
+  subject: "Corporate day out enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে অফিসের ডে-আউট করতে চাই।\nতারিখ: ____\nকতজন: __\nপ্রতিষ্ঠানের নাম:"
+  blocks:
+    - p: "অফিসের ডে-আউট, টিম ডে, মিটিং কিংবা উৎসবের আয়োজন, ২০০ জন পর্যন্ত। দশ একরের বাগানঘেরা রিসোর্ট, ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিটের পথ।"
+    - h2: যা যা পাবেন
+    - list:
+        - b: ৩০০ জনের বসার ব্যবস্থা
+          s: "চারপাশ খোলা, ছাউনি দেওয়া জায়গায় ৩০০ জন পর্যন্ত বসতে পারেন। ওয়াই-ফাই ও প্রজেক্টর আছে, আর স্ক্রিন, সাউন্ড সিস্টেম ও মাইক্রোফোন বসানোর জায়গাও আছে।"
+        - b: টিম গেমের মাঠ
+          s: "ক্রিকেট, ফুটবল, ভলিবল আর ব্যাডমিন্টনের জন্য দুটি বড় মাঠ, ছায়া দেয় কয়েকশো বছরের পুরোনো একটি বটগাছ।"
+        - b: সুইমিং পুল ও লেক
+          s: "ধীরে ধীরে ১.২ মিটার পর্যন্ত গভীর পুল, ছোটদের জন্য আলাদা অগভীর পুল, আর ভিউয়িং প্ল্যাটফর্মসহ এক একরের লেক।"
+        - b: আমাদের রান্নাঘরের খাবার
+          s: "ওয়েলকাম ড্রিংক ও তাজা ফল, সকালের নাস্তা, দুপুরের খাবার আর বিকেলের নাস্তা। [মেনু দেখুন](/eat/)।"
+        - b: ব্যাকআপ জেনারেটর
+          s: "রিসোর্টে নিজস্ব ব্যাকআপ জেনারেটর আছে।"
+        - b: পার্কিং
+          s: "গাড়ি ও বাস রাখার জায়গা আছে।"
+    - h2: আপনার দলের জন্য প্যাকেজ
+    - p: "প্রতিটি অফিসের দিন আলাদা, তাই আপনার তারিখ, দলের আকার আর পরিকল্পনা অনুযায়ী আমরা প্যাকেজ সাজিয়ে দিই: মিটিংয়ের জায়গা, টিম গেম, সুইমিং পুল আর খাবার। দাম জানতে মেসেজ বা কল করুন।"
+    - h2: যাঁরা এসেছেন
+    - p: "প্রাণ-আরএফএল, ইউনিলিভার, প্রাইম ব্যাংক, মেঘনা গ্রুপ, ড্যাফোডিল ইউনিভার্সিটি, নাভানা গ্রুপ, ডাচ-বাংলা ব্যাংক, বসুন্ধরা গ্রুপ, ওয়ালটন ও ব্যাংক এশিয়ার টিম।"
+    - note: "আরও দেখুন: [মাঠ ও পুল](/grounds/), [পিকনিক ও গ্রুপ](/bn/picnic/), [প্রশ্নোত্তর](/bn/faq/)।"
+  book:
+    h2: অফিসের দিনটির পরিকল্পনা করুন
+    p: "তারিখ, কতজন আসবেন আর কী দরকার জানিয়ে দিন: মিটিং, টিম গেম, নাকি দুটোই।"

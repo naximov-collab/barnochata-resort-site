@@ -1,0 +1,66 @@
+# /family/ and /bn/family/. Facts from the owner, 16 Nov 2026: pool open in the daytime and not
+# supervised; extra beds and cots on request. Cottage facts from content/rooms/.
+photo: pool
+og: shornali
+en:
+  title: "Family Resort near Dhaka with Pool | Barnochata, Savar"
+  description: "A family garden resort 40 minutes from Dhaka: a sloping pool and a kids' pool, a playground, playing fields and family cottages. Under-3s stay free."
+  crumb: Families
+  kw: "Family resort near Dhaka · Zirabo, Ashulia, Savar"
+  h1: Room for the whole family
+  alt: The pool under tall trees at Barnochata
+  subject: "Family stay enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to book a family stay at Barnochata.\nDates: ____ to ____\nGuests: __ adults, __ children (ages: __)\nName:"
+  blocks:
+    - p: "Barnochata began as a family estate and still feels like one: ten acres of lawns and shade, a pool that adults and children can share, and cottages with room for everyone. About 40 minutes from central Dhaka."
+    - h2: For children
+    - list:
+        - b: Two pools
+          s: "The main pool slopes gently to 1.2 m, and there is a separate shallow pool for little ones. The pool is open in the daytime and is not supervised, so please keep children with you."
+        - b: Playground
+          s: "Swings, slides and rocking horses, with shaded benches for parents."
+        - b: Fields and the lake
+          s: "Two playing fields under an old banyan, and a one-acre lake with a viewing platform."
+        - b: Children's prices
+          s: "Under 3 free; ages 3–10 get 20% off, on every stay and every day package."
+        - b: Extra beds and cots
+          s: "Available on request. Please contact us when you book."
+    - h2: Family cottages
+    - rooms: [shornali, akashmoni]
+    - note: "Shornali is a whole cottage with its own garden, 2 double bedrooms and a kitchen, and sleeps 4 adults and 2 children as standard. AkashMoni has 2 bedrooms. Every overnight stay includes welcome drinks and four meals. [All cottages](/stay/)."
+    - h2: Or come for the day
+    - p: "Day-long packages run {hours}, every day, from {grounds} a person with meals and the pool. [Day-long prices](/day/)."
+  book:
+    h2: Plan a family stay
+    p: "Tell us your dates, how many adults and children are coming, and the children's ages."
+bn:
+  title: "ঢাকার কাছে পারিবারিক রিসোর্ট, সুইমিং পুলসহ | বর্ণচ্ছটা"
+  description: "ঢাকা থেকে ৪০ মিনিটে পরিবার নিয়ে থাকার রিসোর্ট: বড়দের ও ছোটদের সুইমিং পুল, খেলার জায়গা, মাঠ আর পারিবারিক কটেজ। ৩ বছরের কম বয়সীদের চার্জ নেই।"
+  crumb: পরিবারের জন্য
+  kw: "ঢাকার কাছে পারিবারিক রিসোর্ট · জিরাবো, আশুলিয়া, সাভার"
+  h1: পুরো পরিবারের জন্য জায়গা
+  alt: বর্ণচ্ছটার সুইমিং পুল, চারপাশে উঁচু গাছ
+  subject: "Family stay enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে পরিবার নিয়ে থাকতে চাই।\nতারিখ: ____ থেকে ____\nঅতিথি: __ জন প্রাপ্তবয়স্ক, __ জন শিশু (বয়স: __)\nনাম:"
+  blocks:
+    - p: "বর্ণচ্ছটার শুরু একটি পারিবারিক বাগানবাড়ি হিসেবে, আর এখনো সেই আমেজটাই আছে: দশ একর জুড়ে সবুজ মাঠ আর গাছের ছায়া, বড়-ছোট সবাই মিলে নামার মতো সুইমিং পুল, আর সবার জায়গা হয় এমন কটেজ। ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিটের পথ।"
+    - h2: শিশুদের জন্য
+    - list:
+        - b: দুটি সুইমিং পুল
+          s: "মূল পুলটি ধীরে ধীরে ১.২ মিটার পর্যন্ত গভীর, আর ছোটদের জন্য আলাদা অগভীর পুল আছে। পুল দিনের বেলা খোলা থাকে, তবে দেখভালের জন্য কেউ থাকেন না, তাই শিশুদের সবসময় সঙ্গে রাখুন।"
+        - b: খেলার জায়গা
+          s: "দোলনা, স্লিপার আর দোল-খাওয়া ঘোড়া, পাশে অভিভাবকদের জন্য ছায়ায় বসার বেঞ্চ।"
+        - b: মাঠ আর লেক
+          s: "পুরোনো বটগাছের ছায়ায় দুটি খেলার মাঠ, আর ভিউয়িং প্ল্যাটফর্মসহ এক একরের লেক।"
+        - b: শিশুদের দাম
+          s: "৩ বছরের কম বয়সীদের জন্য কোনো চার্জ নেই; ৩ থেকে ১০ বছর বয়সীদের জন্য ২০% ছাড়, রাতে থাকা ও সব ডে-লং প্যাকেজে।"
+        - b: বাড়তি বিছানা ও শিশুদের খাট
+          s: "অনুরোধে পাওয়া যায়। বুকিংয়ের সময় আমাদের জানিয়ে দিন।"
+    - h2: পারিবারিক কটেজ
+    - rooms: [shornali, akashmoni]
+    - note: "স্বর্ণালী একটি পুরো কটেজ: নিজস্ব বাগান, দুটি ডাবল বেডরুম আর রান্নাঘর; সাধারণভাবে ৪ জন প্রাপ্তবয়স্ক ও ২টি শিশু থাকতে পারে। AkashMoni-তে আছে দুটি বেডরুম। প্রতিটি রাতের প্যাকেজে থাকছে ওয়েলকাম ড্রিংক আর চার বেলার খাবার। [সব কটেজ](/bn/stay/)।"
+    - h2: অথবা শুধু দিনের জন্য আসুন
+    - p: "ডে-লং প্যাকেজ {hours}, প্রতিদিন; খাবার আর সুইমিং পুলসহ জনপ্রতি {grounds} থেকে। [ডে-লং প্যাকেজের দাম](/bn/day/)।"
+  book:
+    h2: পরিবার নিয়ে থাকার পরিকল্পনা করুন
+    p: "তারিখ, কতজন প্রাপ্তবয়স্ক ও শিশু আসবেন আর শিশুদের বয়স জানিয়ে দিন।"

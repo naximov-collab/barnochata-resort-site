@@ -1,0 +1,21 @@
+---
+import { site, mailLink, googleRating } from '../lib/content';
+import { ui, type Locale } from '../lib/i18n';
+interface Props { wa: string; subject: string; locale?: Locale }
+const { wa, subject, locale = 'en' } = Astro.props;
+const t = ui[locale];
+---
+<section class="book" id="book">
+<div class="wrap">
+<div>
+<slot />
+{locale !== 'bn' && <p lang="bn">{site.book_bn}</p>}
+</div>
+<div class="btns">
+<a class="btn" href={wa} rel="noopener noreferrer">{locale === 'bn' ? 'হোয়াটসঅ্যাপ' : 'WhatsApp'} {site.whatsapp_display}</a>
+<a class="btn ghost" href={mailLink(subject)}>{site.email}</a>
+<p class="tels">{t.orCall} <a href={`tel:${site.call_primary_e164}`}>{site.call_primary_display}</a> · <a href={`tel:${site.call_backup_e164}`}>{site.call_backup_display}</a></p>
+<p class="tels rating"><a href={site.maps} data-ev="reviews" rel="noopener noreferrer">{googleRating(locale)}</a></p>
+</div>
+</div>
+</section>

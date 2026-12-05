@@ -1,0 +1,76 @@
+.stair.fit{font-size:clamp(28px,6.4vw,64px);letter-spacing:.02em}.stair.fit span{text-align:left}.hero.short{min-height:70vw}.hero.short .in{padding-top:76px;padding-bottom:32px}.hero.short .stair{font-size:clamp(36px,9vw,92px)}.crumb{margin:0 0 10px;font:600 13px/1.4 var(--sans);letter-spacing:.02em}.crumb ol{list-style:none;margin:0 0 0 -10px;padding:0 10px;display:inline-flex;flex-wrap:wrap;align-items:center;background:rgba(14,21,17,.5);border-radius:2px}.crumb li{display:flex;align-items:center}.crumb li+li:before{content:"/";margin:0 .55em;opacity:.75}.crumb a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:24px}.crumb [aria-current]{opacity:.9}.guide{list-style:none;padding:0;margin-top:22px}.guide li{padding:12px 0;border-bottom:1px solid var(--line)}.guide b{display:block;font:400 20px/1.3 var(--serif)}.guide span{color:var(--mute);font-size:15px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}.chips li{border:1px solid var(--line);padding:7px 10px;font:600 11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}.price{font:400 clamp(32px,6vw,56px)/1.1 var(--serif);color:var(--leaf);margin:.7em 0}.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:.7em 0;padding-bottom:8px}.strip a{flex:0 0 auto;scroll-snap-align:start}.strip img{width:min(42vw,160px);height:auto;aspect-ratio:4/3;object-fit:cover}.more{margin:0 0 1em}.spec{list-style:none;padding:0;margin:.7em 0;border-top:1px solid var(--ink)}.spec li{display:grid;grid-template-columns:7.5em 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.spec b{font-weight:600}dialog#lb{max-width:min(960px,94vw);border:0;padding:0;background:#111}dialog#lb::backdrop{background:#111c}dialog#lb img{width:auto;max-width:100%;height:auto}dialog#lb button{position:absolute;top:8px;right:8px;min-height:48px}.jumps{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}.jumps a{color:var(--leaf)}.gal{display:grid;gap:22px;margin-top:28px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e7e1d8}.gal figcaption{margin-top:8px;color:var(--mute);font-size:14px}.faq{margin-top:22px;border-top:1px solid var(--ink)}.faq details{border-bottom:1px solid var(--line);padding:14px 0}.faq summary{font:400 20px/1.35 var(--serif);cursor:pointer}.faq p{margin-top:8px;color:var(--mute)}.prose p+p{margin-top:12px}.sibs{margin-top:8px}.maplink{margin-top:16px}h3,.sub{font:400 22px/1.3 var(--serif);margin-top:22px;text-transform:none;letter-spacing:0;color:var(--ink)}.chap h2{line-height:1.08;margin:6px 0 .7em;text-align:left;text-wrap:balance}.dishes{list-style:none;padding:0;margin:8px 0 22px}.dishes li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}@media(min-width:900px){.hero.short{min-height:62vh}.hero.short .in{padding:104px 40px 64px}.gal{grid-template-columns:repeat(3,max-content);justify-content:start;align-items:start;gap:16px 14px}.gal figure{max-width:200px}.gal figure.t240{max-width:240px}.gal a.ph{display:block;color:inherit;text-decoration:none}.guide{max-width:62ch}.dishes{columns:2;column-gap:48px}.place.has-photo{display:grid;grid-template-columns:auto minmax(16rem,36rem);gap:16px 28px;align-items:start;justify-content:start}.place picture{width:auto}.place figcaption{margin-top:0}.place.text{max-width:68ch}.place .shot{width:480px;max-width:100%;height:auto}.place .shot.wide{width:520px}.place .shot.tall{width:360px;max-width:100%}}
+@media(min-width:1200px){.gal{grid-template-columns:repeat(4,max-content)}.gal figure.t260{max-width:260px}}
+.guide a{color:var(--leaf);text-decoration:underline;text-underline-offset:.18em}
+.h2 [lang=bn]{display:block;margin:.3em 0 0;font:400 clamp(18px,4.2vw,26px)/1.7 var(--bn);letter-spacing:0;text-transform:none}
+.book h2 [lang=bn]{margin-top:.3em;margin-bottom:0;opacity:1}
+.book p.after+p[lang=bn]{margin-top:.7em}
+.places{display:flex;flex-direction:column;gap:36px;margin-top:28px}
+.place picture{display:block;width:100%}
+.place img{width:100%;height:auto;background:#e7e1d8}
+.place img.frame{aspect-ratio:4/3;object-fit:cover}
+.place h2{text-align:left;margin:0 0 .4em;line-height:1.25}
+.place figcaption,.place.text p{color:var(--mute);font-size:15px}
+.place figcaption p,.place.text p{margin:0;max-width:62ch}
+.place figcaption{margin-top:10px}
+.place.text{border-top:1px solid var(--line);padding-top:16px}
+@media(min-width:900px){.place.has-photo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px 40px;align-items:start}.place.portrait{grid-template-columns:minmax(180px,380px) minmax(0,1fr)}.place figcaption{margin-top:0}.place.text{max-width:68ch}}@media(min-width:900px){.place.has-photo,.place.portrait{display:grid;grid-template-columns:min(480px,44vw) minmax(16rem,34rem);gap:16px 32px;align-items:start;justify-content:start}.place.has-photo picture{display:block;width:100%}.place .shot,.place .shot.wide,.place .shot.tall,.place.has-photo picture img{width:100%;max-width:none;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 40%}}
+
+/* Layout QA, 10 Nov 2026 */
+section>.h2:not(:first-child),section>div[id]>.h2:first-child{margin-top:clamp(48px,7vw,96px)}
+section>.price+.after{margin-top:0}
+.gal figure{min-width:0}
+.gal a.ph{display:block;color:inherit;text-decoration:none}
+@media(min-width:600px){.gal img{object-position:center 45%}
+.gal figcaption{line-height:1.4}
+.gal{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px 20px;align-items:start;justify-content:stretch}}
+@media(min-width:900px){.gal{grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:28px 20px}
+.gal figure,.gal figure.t240,.gal figure.t260{max-width:none}
+.tl{margin-left:0;max-width:760px}
+.spec,.faq{max-width:760px}
+.dishes{max-width:960px}
+.maplink{max-width:380px}
+}
+@media(min-width:1200px){.gal{grid-template-columns:repeat(auto-fill,minmax(232px,1fr))}}
+@media(min-width:900px){.hero.short .in{padding-left:var(--gut);padding-right:var(--gut)}}
+
+/* Wide desktop: use the full width (27 Nov 2026). Headings sit in a left rail
+   and their text runs beside them; Bangla intro text sits next to the English.
+   Phones and small laptops (< 1100px) keep the single column. */
+@media(min-width:1100px){
+main>section:not(.hero,.book,.prose:not(:has(>.h2))){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(48px,5vw,104px);align-items:start}
+main>section:not(.hero,.book)>*{grid-column:2;max-width:none}
+main>section:not(.hero,.book)>.h2{grid-column:1;grid-row:span 40;margin:0;padding-right:8px;font-size:clamp(34px,3.3vw,60px)}
+main>section:not(.hero,.book)>.h2~.h2,main>section:not(.hero,.book)>:not(.h2)~.h2,main>section:not(.hero,.book)>:not(.h2)~.h2+*{margin-top:clamp(56px,6vw,104px)}
+main>section:not(.hero,.book)>.h2+*{margin-top:0}
+main>section:not(.hero,.book)>:not(.h2)~.h2+*{margin-top:clamp(56px,6vw,104px)}
+/* Intro (everything before the first heading): English left, Bangla right. */
+main>section:not(.hero,.book)>:not(.h2,.h2~*){grid-column:1}
+main>section:not(.hero,.book)>[lang=bn]:not(.h2~*){grid-column:2}
+main>section:not(.hero,.book)>:not([lang=bn],.h2,.h2~*):has(+[lang=bn]+[lang=bn]){grid-row:span 2}
+main>section:not(.hero,.book)>p.after:not(.h2~*){font-size:18px;line-height:1.65;color:var(--ink);max-width:46ch}
+main>section:not(.hero,.book)>p.after[lang=bn]:not(.h2~*){font-size:18px;line-height:1.85}
+/* A lone English intro with no Bangla beside it: a larger lead across both columns. */
+main>section:not(.hero,.book,.prose)>p.after:first-child:not([lang=bn]):not(:has(+[lang=bn])){grid-column:1/-1;font:400 clamp(22px,1.7vw,28px)/1.45 var(--serif);max-width:38em}
+:lang(bn) main>section:not(.hero,.book,.prose)>p.after:first-child:not(:has(+[lang=bn])){font-family:var(--bn)}
+/* Wide blocks keep the full width. */
+main>section:not(.hero,.book)>:is(.gal,.places,.chap,div:not([id]),dialog,.strip){grid-column:1/-1}
+main>section:not(.hero,.book)>:is(.guide,.tl,.spec,.faq,.dishes){max-width:none;margin-left:0}
+main>section:not(.hero,.book) .guide b{font-size:22px}
+main>section:not(.hero,.book) .guide span{font-size:16px}
+main>section:not(.hero,.book)>p.note{max-width:70ch}
+/* Prose pages (privacy, terms): two text columns. */
+main>section.prose:not(:has(>.h2)){columns:2;column-gap:clamp(48px,5vw,104px)}
+main>section.prose:not(:has(>.h2))>*{break-inside:avoid}
+main>section.prose.prose:not(:has(>.h2))>p.after{max-width:62ch;font-size:17px;color:var(--ink)}
+/* Cottage pages: the photos sit beside the price and description. */
+main>section:not(.hero,.book)>.price~div.strip{grid-column:2;grid-row:1/span 4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;overflow:visible;margin:0;padding:0}
+main>section:not(.hero,.book)>.price~.strip img{width:100%}
+main>section:not(.hero,.book)>.price~details.more{grid-column:2}
+main>section:not(.hero,.book)>.price~details.more .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;overflow:visible}
+main>section:not(.hero,.book)>.price~details.more .strip img{width:100%}
+/* Menus: dish groups side by side across the full width. */
+main>section:not(.hero,.book)>div[id]:has(.dishes){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(48px,5vw,104px);align-content:start}
+main>section>div[id]:has(.dishes)>:not(div){grid-column:1/-1}
+main>section>div[id]:has(.dishes) .dishes{columns:2;max-width:none}
+main>section>div[id]:has(.dishes) .dishes li{break-inside:avoid}
+}

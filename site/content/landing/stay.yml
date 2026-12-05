@@ -1,0 +1,31 @@
+# /bn/stay/: the Bangla cottage list. The English page is src/pages/stay/index.astro.
+# Cottage names stay in Latin script until their Bangla spellings are checked against
+# the signs (title_bn in content/rooms/); Shornali's is confirmed.
+photo: forest
+og: forest
+bn:
+  title: "ঢাকার কাছে রাতে থাকার রিসোর্ট, কটেজ {stay_from} থেকে | বর্ণচ্ছটা"
+  description: "সাভারের জিরাবোতে সাতটি বাগানঘেরা কটেজ ও স্যুট, চার বেলার খাবারসহ প্রতি রাত {stay_from} থেকে। পারিবারিক কটেজ, পুলের পাশের স্যুট আর দম্পতিদের নিরিবিলি কটেজ।"
+  crumb: কটেজ ও রুম
+  kw: "ঢাকার কাছে রিসোর্টের কটেজ · আশুলিয়া, সাভার"
+  h1: কটেজ ও রুম
+  alt: বর্ণচ্ছটার সুইমিং পুল আর উঁচু গাছ
+  subject: "Booking enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে একটি কটেজ বুক করতে চাই।\nতারিখ: ____ থেকে ____\nঅতিথি: __ জন প্রাপ্তবয়স্ক, __ জন শিশু\nনাম:"
+  blocks:
+    - p: "থাকার সাতটি ধরন: পুরো প্রাইভেট কটেজ থেকে শুরু করে রেস্টুরেন্টের ওপরের সাধারণ ডাবল রুম। প্রতিটি রাতের দামে থাকছে ওয়েলকাম ড্রিংক, চার বেলার খাবার (সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর রাতে বারবিকিউ), আর পুল, লেক ও বাগানে ঘোরাফেরা।"
+    - h2: কোন কটেজ আপনার জন্য?
+    - list:
+        - b: বড় পরিবার বা দল
+          s: "[স্বর্ণালী](/stay/shornali/) (পুরো কটেজ, দুটি ডাবল বেডরুম, রান্নাঘর) অথবা [AkashMoni](/stay/akashmoni/) (দুটি বেডরুম)। [পরিবার নিয়ে থাকা](/bn/family/)।"
+        - b: পুলের পাশে
+          s: "[Shymoli & Dipali](/stay/shymoli-dipali/)।"
+        - b: দম্পতিদের জন্য
+          s: "[Nilanjona & Noyontara](/stay/nilanjona/), [Banalota Sheen & Shondha Matoti](/stay/banalota/), [Sreenagor Kothir](/stay/sreenagor/)। [দম্পতিদের জন্য](/bn/couples/)।"
+        - b: সাধারণ রুম, সবকিছুর কাছে
+          s: "[Mitali Rooms](/stay/mitali/), ডাবল বা টুইন।"
+    - rooms: all
+    - note: "চেক-ইন {check_in}, চেক-আউট {check_out}। রুমে ধূমপান নিষেধ। দাম ভ্যাটসহ; ৫% সার্ভিস চার্জ আলাদা। ৩ বছরের কম বয়সী শিশুদের জন্য কোনো চার্জ নেই; ৩ থেকে ১০ বছর বয়সীদের জন্য ২০% ছাড়। বাড়তি বিছানায় সর্বোচ্চ ২ জন প্রাপ্তবয়স্ক, জনপ্রতি {extra_adult} (AkashMoni-তে {extra_adult_akash})। চেক-ইনের সময় দম্পতিদের বিবাহের সনদ অথবা জাতীয় পরিচয়পত্র (এনআইডি) দেখাতে হবে।"
+  book:
+    h2: কোন কটেজ খালি আছে জেনে নিন
+    p: "তারিখ জানিয়ে দিন, আমরা জানাব কোন কটেজ খালি আছে। তারিখ নিশ্চিত করতে {deposit} অগ্রিম, বিকাশে অথবা সরাসরি রিসোর্টে।"

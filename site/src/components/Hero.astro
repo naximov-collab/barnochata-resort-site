@@ -1,0 +1,47 @@
+---
+import { homeWa, type PhotoSet } from '../lib/content';
+import type { Locale } from '../lib/i18n';
+import Header from './Header.astro';
+interface Props {
+  photo: PhotoSet;
+  alt: string;
+  short?: boolean;
+  portrait?: boolean;
+  enquire?: string;
+  trail?: { name: string; path: string }[];
+  locale?: Locale;
+}
+const { photo, alt, short = false, portrait = false, enquire = homeWa, trail = [], locale = 'en' } = Astro.props;
+const hero = photo.hero;
+const desk = (photo.desktop ?? []).filter((variant) => variant.w > hero.largeW);
+// library and nilanjona only have 512px phone/tablet files; from 641px they use the desktop ladder
+// (heroPreload preloads its first step for 641-1199px), otherwise a 1024px laptop doubles them up.
+const deskMedia = hero.largeW < 800 && desk.length > 0 ? '(min-width: 641px)' : '(min-width: 1200px)';
+const srcset = (kind: 'avif' | 'webp', base: string, baseW: number) =>
+  [`${base} ${baseW}w`, ...desk.map((variant) => `${variant[kind]} ${variant.w}w`)].join(', ');
+---
+<section class:list={['hero', { short }]}>
+<Header enquire={enquire} locale={locale} />
+<picture>
+{portrait && photo.portrait && <>
+<source media="(max-width:640px)" type="image/avif" srcset={photo.portrait.avif} width={photo.portrait.w} height={photo.portrait.h}>
+<source media="(max-width:640px)" srcset={photo.portrait.webp} width={photo.portrait.w} height={photo.portrait.h}>
+</>}
+{/* Phones get the 800px file only. It is the one preloaded (heroPreload), so a high-density
+    phone no longer fetches the larger file as well. */}
+{!(portrait && photo.portrait) && hero.w < hero.largeW && <>
+<source media="(max-width:640px)" type="image/avif" srcset={hero.avif} width={hero.w} height={hero.h}>
+<source media="(max-width:640px)" type="image/webp" srcset={hero.webp} width={hero.w} height={hero.h}>
+</>}
+{desk.length > 0 && <>
+<source media={deskMedia} type="image/avif" srcset={srcset('avif', hero.avifLarge, hero.largeW)} sizes="100vw">
+<source media={deskMedia} type="image/webp" srcset={srcset('webp', hero.webpLarge, hero.largeW)} sizes="100vw">
+</>}
+<source type="image/avif" srcset={`${hero.avif} ${hero.w}w, ${hero.avifLarge} ${hero.largeW}w`} sizes="100vw">
+<img src={hero.webp} srcset={`${hero.webp} ${hero.w}w, ${hero.webpLarge} ${hero.largeW}w`} sizes="100vw" alt={alt} width={hero.largeW} height={hero.largeH} fetchpriority="high">
+</picture>
+<div class="in">
+{trail.length > 1 && <nav class="crumb" aria-label={locale === 'bn' ? 'আপনি এখানে' : 'Breadcrumb'}><ol>{trail.map((item, index) => index < trail.length - 1 ? <li><a href={item.path}>{item.name}</a></li> : <li aria-current="page">{item.name}</li>)}</ol></nav>}
+<slot />
+</div>
+</section>

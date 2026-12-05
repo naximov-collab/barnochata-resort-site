@@ -1,0 +1,45 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import { policies, photo, site, pageWa, heroPreload } from '../lib/content';
+import { crumbs } from '../lib/schema';
+const library = photo('library');
+const wa = pageWa('policies');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Policies', path: '/policies/' }];
+---
+<Layout
+  ogPhoto="library"
+  title={policies.seo_title}
+  description={policies.seo_description}
+  path="/policies/"
+  preload={heroPreload(library)}
+  jsonld={[crumbs(trail)]}
+  wa={wa}
+>
+<Hero photo={library} alt="The library cottage" short trail={trail} enquire={wa}>
+<h1 class="stair"><span class="kw">Booking, deposit and cancellation</span> Before you book</h1>
+</Hero>
+<section id="deposit">
+<h2 class="h2">How to book</h2>
+<ol class="steps">
+{policies.steps.map((step: string) => <li>{step}</li>)}
+</ol>
+<p lang="bn">{policies.steps_bn}</p>
+<h2 class="h2">Deposit</h2>
+<p class="after">A {site.deposit_percent}% deposit holds the date. bKash merchant {site.bkash}, or pay in person. Cards are accepted at the resort for the balance.</p>
+<h2 class="h2">Cancellation</h2>
+<ul class="guide">
+{policies.cancel.map((row: { window: string; rule: string }) => <li><b>{row.window}</b><span>{row.rule}</span></li>)}
+</ul>
+<p class="note" lang="bn">{policies.cancel_bn}</p>
+<h2 class="h2">Children</h2>
+<p class="after">On every package and every stay: under 3 free, and ages 3–10 get 20% off.</p>
+<p class="after" lang="bn">{site.child_bn}</p>
+<h2 class="h2">Couples</h2>
+<p class="after">{site.couples_note}</p>
+<p class="after" lang="bn">{site.couples_bn}</p>
+<h2 class="h2">Questions</h2>
+<p class="after">Meals, check-in times, children, house rules and getting here: <a href="/faq/">questions guests ask</a>. Day-long prices: <a href="/day/#faq">day-long questions</a>.</p>
+<p class="maplink"><a class="btn line" href={wa} rel="noopener noreferrer">WhatsApp {site.whatsapp_display}</a></p>
+</section>
+</Layout>

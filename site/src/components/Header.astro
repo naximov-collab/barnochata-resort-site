@@ -1,0 +1,22 @@
+---
+import { pageLinks, pageLinksBn } from '../lib/nav';
+import { ui, type Locale } from '../lib/i18n';
+interface Props { enquire?: string; locale?: Locale }
+const { enquire = '/contact/', locale = 'en' } = Astro.props;
+const here = Astro.url.pathname;
+const links = locale === 'bn' ? pageLinksBn : pageLinks;
+const t = ui[locale];
+---
+<header class="top">
+<a class="enq cap" href={enquire} rel={/^https?:/.test(enquire) ? 'noopener noreferrer' : undefined}>{t.enquire}</a>
+<a class="brand" href={locale === 'bn' ? '/bn/' : '/'} lang={locale === 'bn' ? 'en' : undefined}>Barnochata<small lang="bn">বর্ণচ্ছটা</small></a>
+<nav class="cap pages" aria-label={t.pagesLabel}>
+{links.map((item) => <a href={item.href} aria-current={here === item.href ? 'page' : undefined}>{item.label}</a>)}
+</nav>
+<details class="menu">
+<summary class="cap" aria-expanded="false">{t.menu}</summary>
+<nav class="cap" aria-label={t.menu}>
+{links.map((item) => <a href={item.href} aria-current={here === item.href ? 'page' : undefined}>{item.label}</a>)}
+</nav>
+</details>
+</header>

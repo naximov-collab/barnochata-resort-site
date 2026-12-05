@@ -1,0 +1,86 @@
+---
+/**
+ * Phone file, plus an optional desktop-only ladder.
+ *
+ * Variants wider than mobileMax are emitted only inside
+ * <source media="(min-width: 1200px)">. With no variants this is the same
+ * <img> as before, so room strips stay on the current WebP until
+ * scripts/desktop.mjs has a job for that id. The existing AVIF is not added
+ * as a phone source: cottage pages load it only when the photo is opened,
+ * or on a wide screen once a desktop ladder exists.
+ */
+import type { DesktopVariant } from '../lib/desktop';
+interface Fallback {
+  src: string;
+  w: number;
+  h: number;
+  avif?: string;
+  avifW?: number;
+  avifH?: number;
+  webp?: string;
+}
+interface Props {
+  alt: string;
+  fallback: Fallback;
+  variants?: DesktopVariant[];
+  mobileMax?: number;
+  sizes?: string;
+  desktopSizes?: string;
+  loading?: 'lazy' | 'eager';
+  decoding?: 'async' | 'auto' | 'sync';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  class?: string;
+}
+const {
+  alt,
+  fallback,
+  variants = [],
+  mobileMax = 0,
+  sizes = '100vw',
+  desktopSizes = sizes,
+  loading = 'lazy',
+  decoding = 'async',
+  fetchpriority,
+  class: className,
+} = Astro.props;
+
+interface Cand { w: number; url: string }
+const add = (list: Cand[], url: string | undefined, w: number) => {
+  if (!url || list.some((item) => item.w === w)) return;
+  list.push({ url, w });
+};
+const phone = variants.filter((variant) => variant.w <= mobileMax);
+const deskOnly = variants.filter((variant) => variant.w > mobileMax);
+const phoneAvif: Cand[] = [];
+const phoneWebp: Cand[] = [];
+for (const variant of phone) {
+  add(phoneAvif, variant.avif, variant.w);
+  add(phoneWebp, variant.webp, variant.w);
+}
+const deskAvif = [...phoneAvif];
+const deskWebp = [...phoneWebp];
+if (deskOnly.length) {
+  for (const variant of deskOnly) {
+    add(deskAvif, variant.avif, variant.w);
+    add(deskWebp, variant.webp, variant.w);
+  }
+  // Keep a smaller existing file so a desktop thumbnail can skip the large one.
+  // A supplied file wins when it has the same width.
+  add(deskAvif, fallback.avif, fallback.avifW || fallback.w);
+  add(deskWebp, fallback.webp || fallback.src, fallback.w);
+}
+const joined = (list: Cand[]) => [...list].sort((a, b) => a.w - b.w).map((item) => `${item.url} ${item.w}w`).join(', ');
+const picture = deskOnly.length > 0 || phoneAvif.length > 0;
+---
+{picture ? (
+<picture>
+{deskOnly.length > 0 && <>
+<source media="(min-width: 1200px)" type="image/avif" srcset={joined(deskAvif)} sizes={desktopSizes}>
+<source media="(min-width: 1200px)" type="image/webp" srcset={joined(deskWebp)} sizes={desktopSizes}>
+</>}
+{phoneAvif.length > 0 && <source type="image/avif" srcset={joined(phoneAvif)} sizes={sizes}>}
+<img class={className} src={fallback.src} srcset={phoneWebp.length > 1 ? joined(phoneWebp) : undefined} sizes={phoneWebp.length > 1 ? sizes : undefined} alt={alt} width={fallback.w} height={fallback.h} loading={loading} decoding={decoding} fetchpriority={fetchpriority}>
+</picture>
+) : (
+<img class={className} src={fallback.src} alt={alt} width={fallback.w} height={fallback.h} loading={loading} fetchpriority={fetchpriority}>
+)}

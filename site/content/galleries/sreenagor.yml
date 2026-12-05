@@ -1,0 +1,61 @@
+photos:
+  - id: k01
+    alt: "Sreenagor Kothir, a two-storey Japanese-inspired wooden cottage among the trees"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: k02
+    alt: "Double bed in a Sreenagor Kothir suite, with timber-framed walls and the balcony door"
+    w: 400
+    h: 291
+    sw: 800
+    sh: 583
+  - id: k03
+    alt: "Sreenagor Kothir suite with a wardrobe, TV and its own shower room"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: k04
+    alt: "Double bed below corner windows in a Sreenagor Kothir suite"
+    w: 400
+    h: 292
+    sw: 800
+    sh: 583
+  - id: k05
+    alt: "Timber-framed walls around the double bed in a Sreenagor Kothir suite"
+    w: 400
+    h: 522
+    sw: 400
+    sh: 522
+  - id: k06
+    alt: "Carved wooden door in a Sreenagor Kothir suite"
+    w: 400
+    h: 291
+    sw: 800
+    sh: 583
+  - id: k07
+    alt: "Sreenagor Kothir bedroom with a wooden ceiling and the balcony door open"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: k08
+    alt: "Tiled shower room in Sreenagor Kothir"
+    w: 400
+    h: 533
+    sw: 400
+    sh: 533
+  - id: k09
+    alt: "Paved path through the trees to Sreenagor Kothir"
+    w: 400
+    h: 533
+    sw: 400
+    sh: 533
+  - id: k10
+    alt: "Sreenagor Kothir with its shared upper balcony and carved gables"
+    w: 400
+    h: 533
+    sw: 400
+    sh: 533

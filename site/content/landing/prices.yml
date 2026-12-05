@@ -1,0 +1,78 @@
+# /prices/ and /bn/prices/. Every price on one page, cheapest first, for "budget / cheap resort
+# near Dhaka" and "Savar resort list with price" searches (Search Console, Nov 2025 to Nov 2026:
+# about 3,700 and 3,300 impressions a year, no page matched). Prices are never typed here: they
+# come from content/day.yml, content/site.yml and content/rooms/ (src/lib/i18n.ts).
+photo: lawn
+og: lawn
+en:
+  title: "Budget Resort near Dhaka, Prices from {grounds_bdt} | Barnochata"
+  description: "Every Barnochata price on one page, cheapest first: day-long from {grounds} a person with meals and the pool, day rooms from {day_room_from}, nights from {stay_from}."
+  crumb: Prices
+  kw: "Budget resort near Dhaka · Savar resort prices"
+  h1: Every price on one page
+  alt: The lawn under tall trees at Barnochata
+  subject: "Price enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to know the price for my dates at Barnochata.\nDate: ____\nGuests: __ adults, __ children\nName:"
+  hero_price: "From {grounds} a person, with meals and the pool"
+  blocks:
+    - p: "Barnochata is a ten-acre garden resort in Zirabo, Ashulia (Savar), about 40 minutes from central Dhaka. Here is everything we offer, from the least you can spend to a whole private cottage. Every package includes meals."
+    - h2: "The least you can spend: {grounds}"
+    - p: "{grounds} a person, {hours}, buys the grounds and the swimming pool for the day, with welcome drinks and fresh fruit, breakfast, lunch, afternoon snacks, 90 minutes in the pool and the playground. No room. [More about the pool](/pool/)."
+    - h2: Day-long packages
+    - dayPrices: true
+    - h2: Group days with a room
+    - groupPrices: true
+    - h2: Overnight stays
+    - rooms: all
+    - note: "Prices per night, VAT included, 5% service charge extra. Every overnight stay includes welcome drinks and four meals: breakfast, lunch, evening snacks and a barbecue dinner. [Compare cottages](/stay/)."
+    - h2: Ways to spend less
+    - list:
+        - b: Children pay less
+          s: "Under 3 free; ages 3–10 get 20% off, on every stay and every day package."
+        - b: Two people, one day
+          s: "A room for the day costs from {day_room_from}, {hours}, instead of a night's stay. [For couples](/couples/)."
+        - b: Come as a group
+          s: "Group days are {group} a person with a room. Ask about discounts for school and student groups. [Picnics and groups](/picnic/)."
+        - b: Weekends and holidays
+          s: "Weekend and seasonal prices are given on request. Message us your date for the exact price."
+        - b: Pay the rest on arrival
+          s: "A {deposit} deposit by bKash or in person holds the date; the rest is paid at the resort. [Deposit and cancellation](/policies/)."
+  book:
+    h2: Ask the price for your date
+    p: "Tell us the date and how many adults and children are coming, and we'll reply with the total."
+bn:
+  title: "কম খরচে ঢাকার কাছে রিসোর্ট, জনপ্রতি {grounds} থেকে | বর্ণচ্ছটা"
+  description: "বর্ণচ্ছটার সব দাম এক পাতায়: খাবার ও পুলসহ ডে-লং জনপ্রতি {grounds}, দিনের জন্য রুম {day_room_from} থেকে, রাতে থাকা {stay_from} থেকে।"
+  crumb: দাম
+  kw: "কম খরচে ঢাকার কাছে রিসোর্ট · সাভারের রিসোর্টের দাম"
+  h1: সব দাম এক পাতায়
+  alt: বর্ণচ্ছটার উঁচু গাছের নিচে সবুজ মাঠ
+  subject: "Price enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, আমার তারিখে বর্ণচ্ছটা রিসোর্টের দাম জানতে চাই।\nতারিখ: ____\nঅতিথি: __ জন বড়, __ জন শিশু\nনাম:"
+  hero_price: "জনপ্রতি {grounds} থেকে, খাবার ও পুলসহ"
+  blocks:
+    - p: "জিরাবো, আশুলিয়ায় (সাভার) দশ একরের বাগানঘেরা রিসোর্ট বর্ণচ্ছটা, ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিটের পথ। সবচেয়ে কম খরচের প্যাকেজ থেকে পুরো একটি কটেজ পর্যন্ত, সব দাম এখানে। প্রতিটি প্যাকেজে খাবার আছে।"
+    - h2: "সবচেয়ে কম খরচে: {grounds}"
+    - p: "জনপ্রতি {grounds}, {hours}: সারা দিন রিসোর্টের মাঠ ও সুইমিং পুল, সঙ্গে ওয়েলকাম ড্রিংক ও তাজা ফল, সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা, ৯০ মিনিট পুল আর শিশুদের খেলার জায়গা। রুম ছাড়া। [সুইমিং পুল](/bn/pool/)।"
+    - h2: ডে-লং প্যাকেজ
+    - dayPrices: true
+    - h2: রুমসহ গ্রুপ ডে-লং
+    - groupPrices: true
+    - h2: রাতে থাকা
+    - rooms: all
+    - note: "প্রতি রাতের দাম, ভ্যাটসহ; ৫% সার্ভিস চার্জ আলাদা। প্রতিটি রাতের প্যাকেজে থাকছে ওয়েলকাম ড্রিংক আর চার বেলার খাবার: সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর রাতে বারবিকিউ। [কটেজগুলো তুলনা করুন](/bn/stay/)।"
+    - h2: খরচ কমানোর উপায়
+    - list:
+        - b: শিশুদের খরচ কম
+          s: "৩ বছরের কম বয়সীদের চার্জ নেই; ৩–১০ বছর বয়সীদের ২০% ছাড়, প্রতিটি রাতের ও দিনের প্যাকেজে।"
+        - b: দুজন, এক দিন
+          s: "রাতে না থেকে দিনের জন্য রুম {day_room_from} থেকে, {hours}। [দম্পতিদের জন্য](/bn/couples/)।"
+        - b: দলবেঁধে আসুন
+          s: "রুমসহ গ্রুপ ডে-লং জনপ্রতি {group}। স্কুল ও ছাত্রছাত্রীদের দলের জন্য ছাড়ের কথা জিজ্ঞেস করুন। [পিকনিক ও গ্রুপ](/bn/picnic/)।"
+        - b: সাপ্তাহিক ছুটি ও উৎসবের সময়
+          s: "সাপ্তাহিক ছুটি আর মৌসুমের দাম জানতে তারিখ জানিয়ে মেসেজ করুন।"
+        - b: বাকিটা এসে দিন
+          s: "{deposit} অগ্রিম বিকাশে বা সরাসরি দিলে তারিখ নিশ্চিত হয়; বাকি টাকা রিসোর্টে এসে দেবেন। [অগ্রিম ও বাতিলের নিয়ম](/policies/)।"
+  book:
+    h2: আপনার তারিখের দাম জানুন
+    p: "তারিখ আর কতজন বড় ও শিশু আসছেন জানিয়ে দিন, আমরা মোট খরচ জানিয়ে দেব।"

@@ -1,0 +1,79 @@
+# Contacts, address and the lines shared by every page.
+# Change a number here and every button updates on the next build.
+
+name: Barnochata Resort
+name_bn: বর্ণচ্ছটা রিসোর্ট
+# Other spellings guests search for. Schema alternateName only; not shown on the page.
+alternate_names:
+  - বর্ণছটা রিসোর্ট
+  - বর্নচ্ছটা রিসোর্ট
+  - Bornochota Resort
+  - Barnachata Resort
+  - Bornosota Resort
+whatsapp_display: 01700-000001
+whatsapp_e164: "8801700000001"
+call_primary_display: 01700-000002
+call_primary_e164: "+8801700000002"
+call_backup_display: 01700-000003
+call_backup_e164: "+8801700000003"
+phone_hours: 8am–10pm
+email: bookings@example.com
+bkash: "01700000004"
+deposit_percent: 50
+facebook: https://www.facebook.com/barnochataresort24
+address: Yarpur, Zirabo, Ashulia, Savar, Dhaka
+address_bn: ইয়ারপুর, জিরাবো, আশুলিয়া, সাভার, ঢাকা
+street: Yarpur, Zirabo
+locality: Ashulia, Savar
+region: Dhaka
+country: BD
+lat: 23.9232015
+lng: 90.3269475
+maps: 'https://www.google.com/maps/place/Barnochata+Resort/@23.9232015,90.3243726,17z/data=!3m1!4b1!4m6!3m5!1s0x3755c3206b758dd5:0xafaef14bdb65384d!8m2!3d23.9232015!4d90.3269475!16s%2Fg%2F11fpmhmpvl'
+check_in: "12:00"
+check_out: "11:00"
+day_hours: 9am–6pm
+price_from: 10500
+price_to: 20000
+service_note: Prices per night, VAT included, 5% service charge extra.
+child_note: Children under 3 stay free; ages 3–10 get 20% off.
+couples_note: Couples must show a marriage certificate or NID at check-in.
+# Cloudflare Web Analytics (real-user speed, no cookies). The site token is public by design.
+cf_beacon: f4c959b0f5b3483bb431811d81d8a7fe
+wa_home: "আসসালামু আলাইকুম, I would like to book a stay at Barnochata.\nDates: ____ to ____\nGuests: __ adults, __ children\nName:"
+# Pre-filled WhatsApp message per page (content.ts pageWa). Cottage pages use roomWa; the
+# corporate, picnic, family and couples pages set theirs in content/landing/.
+wa:
+  day: "আসসালামু আলাইকুম, I would like to book a day-long package at Barnochata.\nDate: ____\nGuests: __ adults, __ children\nName:"
+  eat: "আসসালামু আলাইকুম, I would like to ask about a table at the Barnochata restaurant.\nDate: ____\nPeople: __\nName:"
+  grounds: "আসসালামু আলাইকুম, I would like to plan a day at Barnochata.\nDate: ____\nGroup: __ adults, __ children\nName:"
+  location: "আসসালামু আলাইকুম, please send me directions to Barnochata. I am coming from: ____"
+  policies: "আসসালামু আলাইকুম, I have a question about booking at Barnochata."
+# Google rating, shown as a line of text with a link to the listing. Not in the schema
+# (src/lib/schema.ts). Check the listing and update these with the date.
+google_rating: 4.2
+google_reviews: 1204
+google_checked: 2026-11-16
+footer_bn: প্রকৃতির মনোরম পরিবেশ উপভোগ করতে চাইলে বর্ণচ্ছটা রিসোর্ট আপনাদের জন্য।
+book_bn: বুকিং করতে হোয়াটসঅ্যাপে মেসেজ করুন। তারিখ নিশ্চিত করতে ৫০% অগ্রিম বিকাশে।
+stay_bn: "প্রতিটি রাতের প্যাকেজে থাকছে ওয়েলকাম ড্রিংক আর চার বেলার খাবার: সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর রাতে বারবিকিউ।"
+couples_bn: চেক-ইনের সময় দম্পতিদের বিবাহের সনদ অথবা জাতীয় পরিচয়পত্র (এনআইডি) দেখাতে হবে।
+day_bn: ঢাকা থেকে প্রায় ৪০ মিনিটের পথ। পরিবার, বন্ধু কিংবা অফিসের সবাইকে নিয়ে কাটিয়ে যান সবুজে ঘেরা একটা দিন।
+amenities:
+  - AC
+  - Wi-Fi
+  - TV
+  - Tea and coffee maker
+  - Locker
+  - Mini fridge
+  - Bathrobe and slippers
+  - Toiletries
+  - Shower
+  - Hair dryer
+  - Towels
+# Bangla added Nov 2026 for search (facts already on the site). Needs a native-speaker check.
+home_bn: "ঢাকার কাছে রিসোর্ট: সাভারের আশুলিয়ায়, জিরাবোতে দশ একরের বাগানঘেরা পরিবেশে সাতটি কটেজ, সুইমিং পুল, লেক আর বাঙালি খাবারের রেস্টুরেন্ট। ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিট, বিমানবন্দর থেকে আরও কম।"
+stay_list_bn: "ঢাকার কাছে রিসোর্টে রাত কাটানোর জন্য সাতটি কটেজ ও রুম: পুরো প্রাইভেট কটেজ থেকে শুরু করে রেস্টুরেন্টের ওপরের সাধারণ ডাবল রুম। প্রতি রাত ৳১০,৫০০ থেকে ৳২০,০০০, ভ্যাটসহ; ৫% সার্ভিস চার্জ আলাদা।"
+child_bn: "সব প্যাকেজ ও রাতে থাকার ক্ষেত্রে ৩ বছরের কম বয়সী শিশুদের জন্য কোনো চার্জ নেই, আর ৩ থেকে ১০ বছর বয়সীদের জন্য ২০% ছাড়।"
+location_bn: "বর্ণচ্ছটা রিসোর্ট ঢাকার কাছে, সাভারের আশুলিয়ায় জিরাবোর ইয়ারপুরে। ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিট, আর হযরত শাহজালাল বিমানবন্দর থেকে আরও কম সময় লাগে, যানজটের ওপর নির্ভর করে।"
+location_more_bn: "রাতে থাকার অতিথিদের জন্য অনুরোধে বিমানবন্দর থেকে আনা-নেওয়ার ব্যবস্থা করা যায়; বুকিংয়ের সময় জানিয়ে দিন। পথ জানতে ফোন করুন সকাল ৮টা থেকে রাত ১০টা।"

@@ -1,0 +1,43 @@
+# Guest quotes (src/components/Reviews.astro). Up to three show on each page listed in
+# `pages`. Source: the owner's Google Business Profile, screenshots supplied 16 Nov 2026.
+# Rules used:
+# - Only reviews that are positive overall (4 or 5 stars). Mixed or low reviews are not quoted,
+#   even in part, so no quote changes what the guest meant.
+# - Wording is the guest's. Obvious typos were corrected; "…" marks where words were left out.
+# - Credit: first name and last initial, what the visit was if the guest said so, and the
+#   approximate month (worked out from "x months ago" on 16 Nov 2026) or the year.
+# - No review or rating markup in the schema: Google ignores self-published review markup
+#   for a business's own site, and copying Google reviews into schema breaks its rules.
+quotes:
+  - text: "Food was so good I must say… A very calm and quiet resort where nature meets with soul… We went there for day long package but I am definitely going to enjoy night stay very soon."
+    source: "Guest, day-long visit · Google review, October 2026"
+    pages: [home, day]
+    approved: true
+  - text: "Very good environment and their food was very good. Their room is also well organized… Distance is also manageable from Dhaka. Road was also good. Recommend it to everyone."
+    source: "Guest · Google review, September 2026"
+    pages: [home, couples]
+    approved: true
+  - text: "The food was extraordinary. The hospitality was amazing. The area is vast and the cottages are extremely aesthetic."
+    source: "Guest · Google review, July 2026"
+    pages: [home, couples]
+    approved: true
+  - text: "Good place for family outing and night stay. Inhouse food and service of the staff are well mannered and balanced."
+    source: "Guest, family stay · Google review, June 2026"
+    pages: [family]
+    approved: true
+  - text: "Wonderful and very beautiful place to spend a day with your family. Kids friendly, very hospitable, comforting resort. Food was wonderful and all the staff were very kind."
+    source: "Guest, family day · Google review, May 2026"
+    pages: [family, day]
+    approved: true
+  - text: "I was there and was impressed as soon as I entered this resort."
+    source: "Guest, office annual meeting · Google review, 2025"
+    pages: [corporate]
+    approved: true
+  - text: "Such a beautiful place, great service, tasty and fresh food… the resort is neat and clean and the staff are very kind and helpful."
+    source: "Guest · Google review, 2025"
+    pages: [picnic, corporate]
+    approved: true
+  - text: "Amazing place to spend a day with your family/friends/colleagues. Whole place is decorated with trees, flowers & garden. They have a large field & open spaces & a pond… The food was really tasty which was beyond our expectations."
+    source: "Guest · Google review, 2024"
+    pages: [corporate, picnic, day]
+    approved: true

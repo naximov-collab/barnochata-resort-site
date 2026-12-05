@@ -1,0 +1,88 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Lightbox from '../components/Lightbox.astro';
+import { gallery, photo, liveGallery, heroPreload } from '../lib/content';
+import { desktopLightbox, desktopSet } from '../lib/desktop';
+import { crumbs } from '../lib/schema';
+import fs from 'node:fs';
+import path from 'node:path';
+import sharp from 'sharp';
+const first = gallery.items[0];
+const hero = photo(first.photo);
+const rest = gallery.items.slice(1);
+const extras = liveGallery();
+// Every tile is the same 4:3 box (see .gal in page.css): about 230-300px wide on
+// tablets and desktops. Phones (<600px) keep the single 400/480px file they always had.
+// From 600px up, each tile gets a srcset of the files that already exist, so the
+// browser can pick a sharp one; nothing is wider than its own file.
+const TILE = 300; // widest tile, CSS px
+const WIDE = '(min-width: 600px)';
+const pub = path.join(process.cwd(), 'public');
+type Cand = { url: string; w: number; h: number };
+async function dims(url: string): Promise<Cand | undefined> {
+  const abs = path.join(pub, url);
+  if (!fs.existsSync(abs)) return undefined;
+  const meta = await sharp(abs).metadata();
+  return { url, w: meta.width || 0, h: meta.height || 0 };
+}
+// object-fit: cover on a 4:3 box needs a file at least as wide as tile height x aspect.
+function sizesFor(list: Cand[]) {
+  const big = list.reduce((a, b) => (b.w > a.w ? b : a));
+  const factor = Math.max(1, big.w / big.h / (4 / 3));
+  return `${Math.ceil(TILE * factor)}px`;
+}
+const srcset = (list: Cand[]) => [...list].sort((a, b) => a.w - b.w).map((c) => `${c.url} ${c.w}w`).join(', ');
+async function extraLadder(id: string) {
+  const out: Record<'avif' | 'webp', Cand[]> = { avif: [], webp: [] };
+  for (const kind of ['avif', 'webp'] as const) {
+    for (const tag of ['400', '800', '1200', 'xl']) {
+      const found = await dims(`/i/gallery/${id}-${tag}.${kind}`);
+      if (found && !out[kind].some((c) => c.w === found.w)) out[kind].push(found);
+    }
+  }
+  return out;
+}
+const restTiles = rest.map((item: { photo: string; alt: string; caption: string }) => {
+  const set = photo(item.photo);
+  const img = set.card;
+  const webp = [{ url: img.src, w: img.w, h: img.h }, { url: set.hero.webp, w: set.hero.w, h: set.hero.h }, { url: set.hero.webpLarge, w: set.hero.largeW, h: set.hero.largeH }];
+  const avif = [{ url: set.hero.avif, w: set.hero.w, h: set.hero.h }, { url: set.hero.avifLarge, w: set.hero.largeW, h: set.hero.largeH }];
+  return { item, img, set, webp, avif, sizes: sizesFor(webp) };
+});
+const extraTiles = await Promise.all(extras.map(async (item) => ({ item, ladder: await extraLadder(item.id) })));
+function fullSize(item: { w: number; h: number; full?: string }) {
+  const tag = Number(item.full || item.w);
+  if (tag <= item.w + 2) return { w: item.w, h: item.h };
+  return { w: tag, h: Math.round((item.h * tag) / item.w) };
+}
+const trail = [{ name: 'Home', path: '/' }, { name: 'Gallery', path: '/gallery/' }];
+---
+<Layout
+  title={gallery.seo_title}
+  description={gallery.seo_description}
+  path="/gallery/"
+  preload={heroPreload(hero)}
+  jsonld={[crumbs(trail)]}
+>
+<Hero photo={hero} alt={first.alt} short trail={trail}>
+<h1 class="stair"><span class="kw">Barnochata Resort photos · Savar</span> Photos of the resort</h1>
+</Hero>
+<section>
+<p class="after">The pool, the cottages, the kitchen and the grounds. One photograph each, from the resort.</p>
+<div class="gal">
+{restTiles.map(({ item, img, set, webp, avif, sizes }) => (
+<figure><a class="ph" href={set.hero.avifLarge} data-w={set.hero.largeW} data-h={set.hero.largeH}><picture><source media={WIDE} type="image/avif" srcset={srcset(avif)} sizes={sizes}><source media={WIDE} type="image/webp" srcset={srcset(webp)} sizes={sizes}><img src={img.src} alt={item.alt} width={img.w} height={img.h} loading="lazy" decoding="async"></picture></a><figcaption>{item.caption}</figcaption></figure>
+))}
+{extraTiles.map(({ item, ladder }) => {
+  const extra = desktopSet('gallery', item.id);
+  const full = `/i/gallery/${item.id}-${item.full || '1200'}.avif`;
+  const phone = fullSize(item);
+  const big = extra?.variants?.reduce((best, variant) => (variant.w > best.w ? variant : best));
+  const sizes = sizesFor(ladder.webp);
+  return <figure><a class="ph" href={full} data-desktop={desktopLightbox(extra)} data-w={phone.w} data-h={phone.h} data-dw={big?.w} data-dh={big?.h}><picture><source media={WIDE} type="image/avif" srcset={srcset(ladder.avif)} sizes={sizes}><source media={WIDE} type="image/webp" srcset={srcset(ladder.webp)} sizes={sizes}><img src={`/i/gallery/${item.id}-400.webp`} alt={item.alt} width={item.w} height={item.h} loading="lazy" decoding="async"></picture></a><figcaption>{item.caption || item.alt}</figcaption></figure>;
+})}
+</div>
+<Lightbox />
+</section>
+</Layout>

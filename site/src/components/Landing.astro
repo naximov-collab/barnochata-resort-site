@@ -1,0 +1,93 @@
+---
+/**
+ * One template for the search pages (corporate, picnic, family, couples, faq) in both
+ * languages, and for the Bangla versions of home, stay, day, location and contact.
+ * Copy lives in content/landing/<page>.yml under `en:` and `bn:`. Prices and other facts
+ * are {placeholders} filled from site.yml and day.yml (src/lib/i18n.ts), never typed in.
+ */
+import Layout from './Layout.astro';
+import Hero from './Hero.astro';
+import Book from './Book.astro';
+import CottageImg from './CottageImg.astro';
+import Reviews from './Reviews.astro';
+import { readYaml, photo, rooms, day, site, bdt, waLink, heroPreload } from '../lib/content';
+import { rich, fill, money, toBn, ui, type Locale } from '../lib/i18n';
+import { crumbs, faqSchema, resortSchema } from '../lib/schema';
+
+interface Props { page: string; locale: Locale }
+const { page, locale } = Astro.props;
+const data = readYaml(`content/landing/${page}.yml`);
+const c = data[locale];
+if (!c) throw new Error(`content/landing/${page}.yml has no ${locale} copy`);
+const bn = locale === 'bn';
+const base = page === 'home' ? '/' : `/${page}/`;
+const path = bn ? `/bn${base}` : base;
+const img = photo(data.photo);
+const home = bn ? '/bn/' : '/';
+const trail = page === 'home' ? [] : [{ name: ui[locale].home, path: home }, { name: c.crumb, path }];
+
+type Item = { b: string; s?: string };
+type Price = { t: string; b: string; s?: string };
+type Block = {
+  p?: string; h2?: string; note?: string; list?: Item[]; prices?: Price[]; rooms?: string[] | 'all';
+  faq?: { q: string; a: string }[]; steps?: string[]; map?: string; dayPrices?: boolean; groupPrices?: boolean;
+};
+const blocks: Block[] = c.blocks || [];
+const faqs = blocks.flatMap((block) => block.faq || []).map((item) => ({ q: fill(item.q, locale), a: fill(item.a, locale).replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') }));
+
+const roomList = (list: string[] | 'all') =>
+  list === 'all' ? rooms : list.map((slug) => {
+    const found = rooms.find((room) => room.slug === slug);
+    if (!found) throw new Error(`Unknown room ${slug} in content/landing/${page}.yml`);
+    return found;
+  });
+const price = (amount: number) => (bn ? money(amount, 'bn') : bdt(amount));
+const dayRows = [
+  { t: day.grounds_only.price_bdt, b: bn ? day.grounds_only.label_bn : day.grounds_only.label, s: bn ? day.grounds_only.note_bn : `${day.grounds_only.unit}. ${day.grounds_only.note}.` },
+  ...day.rooms.map((row: any) => ({ t: row.price_bdt, b: bn ? row.name_bn : row.name, s: bn ? row.note_bn : row.note })),
+];
+const groupRows = day.group.map((row: any) => ({ t: row.price_bdt, b: bn ? row.name_bn : row.name, s: bn ? row.note_bn : row.note }));
+
+const jsonld: unknown[] = [];
+if (data.resort) jsonld.push(resortSchema(false));
+if (trail.length) jsonld.push(crumbs(trail));
+if (faqs.length) jsonld.push(faqSchema(faqs));
+const wa = waLink(fill(c.wa, locale));
+---
+<Layout
+  title={fill(c.title, locale)}
+  description={fill(c.description, locale)}
+  path={path}
+  ogPhoto={data.og}
+  preload={heroPreload(img)}
+  jsonld={jsonld}
+  wa={wa}
+  locale={locale}
+>
+<Hero photo={img} alt={c.alt} short trail={trail} locale={locale} enquire={wa}>
+<h1 class="stair"><span class="kw">{fill(c.kw, locale)}</span> {fill(c.h1, locale)}</h1>
+{c.hero_price && <p class="cap hero-price">{fill(c.hero_price, locale)}</p>}
+</Hero>
+<section>
+{blocks.map((block) => <>
+{block.h2 && <h2 class="h2">{fill(block.h2, locale)}</h2>}
+{block.p && <p class="after" set:html={rich(block.p, locale)} />}
+{block.list && <ul class="guide">{block.list.map((item) => <li><b set:html={rich(item.b, locale)} />{item.s && <span set:html={rich(item.s, locale)} />}</li>)}</ul>}
+{block.prices && <ol class="tl">{block.prices.map((row) => <li><strong class="t">{fill(row.t, locale)}</strong><div><b set:html={rich(row.b, locale)} />{row.s && <span set:html={rich(row.s, locale)} />}</div></li>)}</ol>}
+{block.dayPrices && <ol class="tl">{dayRows.map((row) => <li><strong class="t">{money(row.t, locale)}</strong><div><b>{row.b}</b><span>{row.s}</span></div></li>)}</ol>}
+{block.groupPrices && <ol class="tl">{groupRows.map((row: any) => <li><strong class="t">{money(row.t, locale)}</strong><div><b>{row.b}</b><span>{row.s}</span></div></li>)}</ol>}
+{block.rooms && <ol class="index">{roomList(block.rooms).map((room) => (
+<li><a href={`/stay/${room.slug}/`}><span class="n">{bn ? toBn(String(room.order).padStart(2, '0')) : String(room.order).padStart(2, '0')}</span><span class="nm"><span lang={bn ? 'en' : undefined}>{room.list_title || room.title}</span>{room.title_bn ? <> <span lang={bn ? undefined : 'bn'}>{room.title_bn}</span></> : null}<small>{bn ? (room as any).line_bn : room.line}</small><span class="pr">{price(room.price_bdt)}</span></span><CottageImg photo={photo(room.photo)} alt={room.alt} /></a></li>
+))}</ol>}
+{block.steps && <ol class="steps">{block.steps.map((step) => <li set:html={rich(step, locale)} />)}</ol>}
+{block.faq && <div class="faq">{block.faq.map((item) => <details><summary>{fill(item.q, locale)}</summary><p set:html={rich(item.a, locale)} /></details>)}</div>}
+{block.map && <p class="maplink"><a class="btn line" href={site.maps} rel="noopener noreferrer">{block.map}</a></p>}
+{block.note && <p class="note" set:html={rich(block.note, locale)} />}
+</>)}
+</section>
+<Reviews page={page} locale={locale} />
+<Book wa={wa} subject={c.subject} locale={locale}>
+<h2 class="h2">{fill(c.book.h2, locale)}</h2>
+{c.book.p && <p class="after" set:html={rich(c.book.p, locale)} />}
+</Book>
+</Layout>

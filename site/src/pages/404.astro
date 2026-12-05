@@ -1,0 +1,22 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import { photo, homeWa, site, heroPreload } from '../lib/content';
+const pool = photo('pool');
+---
+<Layout
+  title="Page not found | Barnochata Resort"
+  description="That page is not on the Barnochata site. See the cottages, or message us on WhatsApp."
+  path="/404.html"
+  robots="noindex"
+  preload={heroPreload(pool)}
+>
+<Hero photo={pool} alt="The pool under tall trees at Barnochata" short>
+<h1 class="stair">Page not found</h1>
+</Hero>
+<section>
+<p class="after">The link may be from the old shop. The cottages, day packages and booking details have moved.</p>
+<p class="maplink"><a class="btn line" href="/stay/">See the cottages</a></p>
+<p class="maplink"><a class="btn line" href={homeWa} rel="noopener noreferrer">WhatsApp {site.whatsapp_display}</a></p>
+</section>
+</Layout>

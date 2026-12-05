@@ -1,0 +1,50 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Book from '../components/Book.astro';
+import { eat, photo, pageWa, heroPreload } from '../lib/content';
+import { crumbs } from '../lib/schema';
+const restaurant = photo('restaurant');
+const wa = pageWa('eat');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Eat', path: '/eat/' }];
+---
+<Layout
+  ogPhoto="restaurant"
+  title={eat.seo_title}
+  description={eat.seo_description}
+  path="/eat/"
+  preload={heroPreload(restaurant)}
+  jsonld={[crumbs(trail)]}
+  wa={wa}
+>
+<Hero photo={restaurant} alt="The restaurant at Barnochata" short trail={trail} enquire={wa}>
+<h1 class="stair"><span class="kw">Restaurant at Barnochata Resort, Savar</span> Bhorta, biryani, Thai</h1>
+</Hero>
+<section>
+<p class="after">{eat.intro}</p>
+<p class="after" lang="bn">{eat.intro_bn}</p>
+<p class="note">{eat.day_note}</p>
+<nav class="jumps cap" aria-label="Menus">
+{eat.menus.map((menu: { id: string; title: string }) => <a href={`#${menu.id}`}>{menu.title}</a>)}
+</nav>
+{eat.menus.map((menu: { id: string; title: string; groups: { id: string; title: string; dishes: string[] }[] }) => (
+<div id={menu.id}>
+<h2 class="h2">{menu.title}</h2>
+<nav class="jumps">
+{menu.groups.map((group) => <a href={`#${group.id}`}>{group.title}</a>)}
+</nav>
+{menu.groups.map((group) => (
+<div>
+<h3 id={group.id}>{group.title}</h3>
+<ul class="dishes">
+{group.dishes.map((dish) => <li>{dish}</li>)}
+</ul>
+</div>
+))}
+</div>
+))}
+</section>
+<Book wa={wa} subject="Table enquiry — Barnochata">
+<h2 class="h2">Ask for a table</h2>
+</Book>
+</Layout>

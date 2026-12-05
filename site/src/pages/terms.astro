@@ -1,0 +1,24 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import { legal, photo, heroPreload } from '../lib/content';
+import { crumbs } from '../lib/schema';
+const library = photo('library');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Terms', path: '/terms/' }];
+---
+<Layout
+  ogPhoto="library"
+  title={legal.terms.seo_title}
+  description={legal.terms.seo_description}
+  path="/terms/"
+  preload={heroPreload(library)}
+  jsonld={[crumbs(trail)]}
+>
+<Hero photo={library} alt="The library cottage" short trail={trail}>
+<h1 class="stair">Terms</h1>
+</Hero>
+<section class="prose">
+{legal.terms.paragraphs.map((paragraph: string) => <p class="after">{paragraph}</p>)}
+<p class="note"><a href="/policies/">Booking, deposit and cancellation</a></p>
+</section>
+</Layout>

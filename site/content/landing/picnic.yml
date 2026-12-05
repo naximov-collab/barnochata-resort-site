@@ -1,0 +1,83 @@
+# /picnic/ and /bn/picnic/. Facts from the owner, 16 Nov 2026: picnic groups up to 50; discounts
+# possible; outside food not allowed; weekend and seasonal prices on request; pool open in the
+# daytime and not supervised.
+photo: play
+og: lawn
+en:
+  title: "Picnic Spot near Dhaka | Barnochata Resort, Ashulia"
+  description: "Picnics for families, friends and groups of up to 50, 40 minutes from Dhaka: lawns, pool, playground and meals. Packages made for your group."
+  crumb: Picnics and groups
+  kw: "Picnic spot near Dhaka · Zirabo, Ashulia, Savar"
+  h1: Picnics and group days
+  alt: The children's playground in the garden
+  subject: "Picnic enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to book a picnic day at Barnochata.\nDate: ____\nGroup: __ adults, __ children\nName:"
+  blocks:
+    - p: "Ten acres of lawns, playing fields and shade for family picnics, friends' get-togethers and school or club groups of up to 50 people, about 40 minutes from central Dhaka."
+    - h2: A picnic day here
+    - list:
+        - b: Lawns and the old banyan
+          s: "Open lawns and two playing fields for cricket, football, volleyball and badminton, shaded by a banyan tree hundreds of years old."
+        - b: The pool
+          s: "90 minutes in the pool is part of the day-long package. It slopes gently to 1.2 m, with a separate shallow pool for small children. The pool is open in the daytime and is not supervised, so please keep children with you."
+        - b: Playground
+          s: "Swings, slides and rocking horses, with shaded benches for parents."
+        - b: The lake
+          s: "One acre, with a viewing platform."
+        - b: Meals
+          s: "Welcome drinks and fresh fruit, breakfast, lunch and afternoon snacks from our kitchen. Outside food is not allowed."
+    - h2: A package for your group
+    - p: "We put together a picnic package around your date, group size and plans: the grounds, the pool and meals. Message or call us for a quote, and ask about discounts for school and student groups."
+    - h2: Good to know
+    - list:
+        - b: Hours
+          s: "{hours}, every day."
+        - b: House rules
+          s: "Outside food, alcohol and pets are not allowed."
+        - b: Getting here
+          s: "Parking for cars and buses. [Directions](/location/)."
+        - b: Booking
+          s: "A {deposit} deposit by bKash or in person holds the date. [Deposit and cancellation](/policies/)."
+    - note: "Office group? See [corporate day outs](/corporate/)."
+  book:
+    h2: Book a picnic day
+    p: "Tell us the date and how many adults and children are coming."
+bn:
+  title: "ঢাকার কাছে পিকনিক স্পট | বর্ণচ্ছটা রিসোর্ট, আশুলিয়া"
+  description: "ঢাকা থেকে ৪০ মিনিটে পরিবার, বন্ধু আর ৫০ জন পর্যন্ত দলের পিকনিক: সবুজ মাঠ, সুইমিং পুল, খেলার জায়গা আর খাবার। আপনার দলের জন্য সাজানো প্যাকেজ।"
+  crumb: পিকনিক ও গ্রুপ
+  kw: "ঢাকার কাছে পিকনিক স্পট · জিরাবো, আশুলিয়া, সাভার"
+  h1: পিকনিক আর দলবেঁধে একটি দিন
+  alt: বাগানে শিশুদের খেলার জায়গা
+  subject: "Picnic enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে পিকনিক করতে চাই।\nতারিখ: ____\nদল: __ জন প্রাপ্তবয়স্ক, __ জন শিশু\nনাম:"
+  blocks:
+    - p: "দশ একর জুড়ে সবুজ মাঠ, খেলার জায়গা আর গাছের ছায়া: পারিবারিক পিকনিক, বন্ধুদের আড্ডা কিংবা স্কুল ও ক্লাবের ৫০ জন পর্যন্ত দলের জন্য। ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিটের পথ।"
+    - h2: পিকনিকের দিনে যা পাবেন
+    - list:
+        - b: সবুজ মাঠ আর পুরোনো বটগাছ
+          s: "খোলা মাঠ আর ক্রিকেট, ফুটবল, ভলিবল ও ব্যাডমিন্টনের জন্য দুটি বড় মাঠ, ছায়া দেয় কয়েকশো বছরের পুরোনো একটি বটগাছ।"
+        - b: সুইমিং পুল
+          s: "ডে-লং প্যাকেজে ৯০ মিনিট সুইমিং পুল থাকছে। পুলটি ধীরে ধীরে ১.২ মিটার পর্যন্ত গভীর, আর ছোটদের জন্য আলাদা অগভীর পুল আছে। পুল দিনের বেলা খোলা থাকে, তবে দেখভালের জন্য কেউ থাকেন না, তাই শিশুদের সবসময় সঙ্গে রাখুন।"
+        - b: খেলার জায়গা
+          s: "দোলনা, স্লিপার আর দোল-খাওয়া ঘোড়া, পাশে অভিভাবকদের জন্য ছায়ায় বসার বেঞ্চ।"
+        - b: লেক
+          s: "ভিউয়িং প্ল্যাটফর্মসহ এক একরের লেক।"
+        - b: খাবার
+          s: "আমাদের রান্নাঘর থেকে ওয়েলকাম ড্রিংক ও তাজা ফল, সকালের নাস্তা, দুপুরের খাবার আর বিকেলের নাস্তা। বাইরের খাবার আনা যাবে না।"
+    - h2: আপনার দলের জন্য প্যাকেজ
+    - p: "আপনার তারিখ, দলের আকার আর পরিকল্পনা অনুযায়ী আমরা পিকনিকের প্যাকেজ সাজিয়ে দিই: মাঠ, সুইমিং পুল আর খাবার। দাম জানতে মেসেজ বা কল করুন; স্কুল ও শিক্ষার্থীদের দলের ছাড়ের বিষয়েও জিজ্ঞেস করুন।"
+    - h2: জেনে রাখুন
+    - list:
+        - b: সময়
+          s: "{hours}, প্রতিদিন।"
+        - b: নিয়ম
+          s: "বাইরের খাবার, অ্যালকোহল আর পোষা প্রাণী আনা যাবে না।"
+        - b: যাতায়াত
+          s: "গাড়ি ও বাস রাখার জায়গা আছে। [পথনির্দেশ](/bn/location/)।"
+        - b: বুকিং
+          s: "তারিখ নিশ্চিত করতে {deposit} অগ্রিম, বিকাশে অথবা সরাসরি রিসোর্টে। [অগ্রিম ও বাতিলের নিয়ম](/policies/)।"
+    - note: "অফিসের দল? দেখুন [কর্পোরেট ডে-আউট](/bn/corporate/)।"
+  book:
+    h2: পিকনিকের দিন বুক করুন
+    p: "তারিখ আর কতজন প্রাপ্তবয়স্ক ও শিশু আসবেন জানিয়ে দিন।"

@@ -1,0 +1,73 @@
+photos:
+  - id: m01
+    alt: "Mitali Rooms building with first-floor balconies above the restaurant"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: m02
+    alt: "Double bed with a padded headboard and a garden window in a Mitali room"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: m03
+    alt: "Mitali double room with air conditioning and a wooden bed"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: m04
+    alt: "Mitali room made up with twin beds"
+    w: 400
+    h: 290
+    sw: 800
+    sh: 580
+  - id: m05
+    alt: "Twin beds and a window onto the trees in a Mitali room"
+    w: 400
+    h: 517
+    sw: 400
+    sh: 517
+  - id: m06
+    alt: "Mitali room with a glass door to the balcony"
+    w: 400
+    h: 290
+    sw: 800
+    sh: 581
+  - id: m07
+    alt: "Shower room in a Mitali room"
+    w: 400
+    h: 565
+    sw: 400
+    sh: 565
+  - id: m08
+    alt: "Wardrobe, dressing table and wall TV in a Mitali room"
+    w: 400
+    h: 526
+    sw: 400
+    sh: 526
+  - id: m09
+    alt: "Single bed with a reading light in a Mitali twin room"
+    w: 400
+    h: 520
+    sw: 400
+    sh: 520
+  - id: m10
+    alt: "Mitali double room with a chaise and the balcony door"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: m11
+    alt: "Double bed and a chaise by the window in a Mitali room"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: m12
+    alt: "Mitali Rooms seen from the garden path"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600

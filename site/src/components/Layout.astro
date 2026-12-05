@@ -1,0 +1,144 @@
+---
+import homeCss from '../styles/home.css?raw';
+import pageCss from '../styles/page.css?raw';
+import { site, bdt, homeWa, googleRating } from '../lib/content';
+import { pageLinks, pageLinksBn } from '../lib/nav';
+import { ui, type Locale } from '../lib/i18n';
+import { alternates, planLinks } from '../lib/routes';
+import ogImages from '../generated/og.json';
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  jsonld?: unknown[];
+  home?: boolean;
+  wa?: string;
+  rail?: string;
+  railSmall?: string;
+  preload?: { small: string; large: string; desktop?: boolean };
+  robots?: string;
+  ogPhoto?: string;
+  locale?: Locale;
+}
+
+const {
+  title,
+  description,
+  path,
+  ogTitle = title,
+  ogDescription = description,
+  jsonld = [],
+  home = false,
+  wa = homeWa,
+  preload,
+  robots,
+  ogPhoto,
+  locale = 'en',
+} = Astro.props;
+const t = ui[locale];
+const railText = Astro.props.rail ?? t.rail;
+const railLabel = Astro.props.railSmall ?? t.railSmall;
+const alt = robots && /noindex/.test(robots) ? undefined : alternates(path);
+const other = alt ? (locale === 'bn' ? alt.en : alt.bn) : undefined;
+const footLinks = locale === 'bn' ? pageLinksBn : pageLinks;
+
+const canonical = `https://barnochata.com${path}`;
+const noindex = Boolean(robots && /noindex/.test(robots));
+const og = (ogPhoto && (ogImages as Record<string, { src: string; w: number; h: number }>)[ogPhoto]) || { src: '/og.jpg', w: 1200, h: 630 };
+const ogUrl = `https://barnochata.com${og.src}`;
+const here = Astro.url.pathname;
+const fixes = `.book .after{color:#fff}.hero{padding:0;content-visibility:visible}.quick a{font-size:12px}.enq,.menu summary,footer a{min-height:48px;display:inline-flex;align-items:center}.menu summary{min-width:48px;justify-content:center}.thumb a{min-height:48px}.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}img{background:#e7e1d8}@media(max-width:359px){.brand{font-size:12px;letter-spacing:.12em}.top{padding:8px}.stair{font-size:clamp(32px,10vw,64px)}}@media(prefers-color-scheme:dark){:root{--paper:#141a16;--ink:#f4f1ea;--mute:#d5ddd6;--line:#314038}.day{background:#1c2620}img{background:#24302a}.menu[open] nav{background:#0e1511}}`;
+// Design fixes (Nov 2026): readable prices and links in dark mode, 44px menu links, a larger
+// breadcrumb hit area, the focus ring visible on the light background, the rating line, the
+// hero price line and the photo viewer's previous/next buttons.
+const design = `a:focus-visible{outline-color:var(--leaf)}.hero a:focus-visible,.book a:focus-visible,.thumb a:focus-visible,.top a:focus-visible{outline-color:#fff}.menu[open] nav{gap:0;padding:6px 16px}.menu[open] nav a{min-height:44px;display:flex;align-items:center}.crumb a{position:relative}.crumb a:after{content:"";position:absolute;inset:-10px -4px}.hero-price{margin:-.2em 0 .9em;max-width:44ch}.rating a{color:inherit}footer .rating{margin-top:12px}@media(prefers-color-scheme:dark){.pr,.price,.tl time,.tl .t,.jumps a,.guide a,.quick a:first-child,.note a,.after a{color:#9fd8b0}.quick a:hover{background:#1c2620}a:focus-visible{outline-color:#9fd8b0}}dialog#lb .lb-prev,dialog#lb .lb-next{top:50%;transform:translateY(-50%);min-width:48px;min-height:64px;padding:0 10px;border:0;background:rgba(0,0,0,.5);color:#fff;font:400 34px/1 var(--serif);cursor:pointer}dialog#lb .lb-prev{left:0;right:auto}dialog#lb .lb-next{right:0}dialog#lb .lb-count{position:absolute;left:12px;top:16px;margin:0;color:#fff;font:600 12px/1 var(--sans);letter-spacing:.12em}dialog#lb img{touch-action:pan-y}`;
+const kw = `.stair .kw{display:block;font:600 12px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px;max-width:44ch}`;
+const bnCss = `body{font-family:var(--bn);line-height:1.7}.btn,.thumb a,.rail a,.quick a,.enq,.menu summary,footer nav a{letter-spacing:0}.stair,.h2,.guide b,.tl b,.faq summary,.sub{font-family:var(--bn);text-transform:none;letter-spacing:0}.stair{font-weight:400;line-height:1.25}.h2{font-weight:400;line-height:1.3}.cap,.stair .kw{letter-spacing:.02em;text-transform:none}.stair .kw{font:600 14px/1.6 var(--bn)}.brand{font-family:var(--serif)}`;
+const css = ((home ? homeCss : homeCss + pageCss) + fixes + design + kw + (locale === 'bn' ? bnCss : ''))
+  .replace(/\/\*[\s\S]*?\*\//g, '')
+  .replace(/\s+/g, ' ')
+  .replace(/\s*([{}:;,>+~])\s*/g, '$1')
+  .replace(/;}/g, '}')
+  .trim();
+const ld = jsonld
+  .map((block) => `<script type="application/ld+json">${JSON.stringify(block).replace(/</g, '\\u003c')}</script>`)
+  .join('');
+// Opens the next page almost instantly: the browser prerenders a same-site page when the visitor
+// hovers a link (computers) or starts to tap it (phones). Files such as photos are left out.
+const speculation = `<script type="speculationrules">${JSON.stringify({
+  prerender: [{
+    source: 'document',
+    where: { and: [
+      { href_matches: '/*' },
+      { not: { href_matches: '/*.*' } },
+      { not: { selector_matches: '[target],[download],[rel~=nofollow]' } },
+    ] },
+    eagerness: 'moderate',
+  }],
+})}</script>`;
+---
+
+<!doctype html>
+<html lang={locale} data-cfb={(site as any).cf_beacon}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FBF8F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141a16" media="(prefers-color-scheme: dark)">
+<title>{title}</title>
+<meta name="description" content={description}>
+{!noindex && <link rel="canonical" href={canonical}>}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={site.name}>
+<meta property="og:title" content={ogTitle}>
+<meta property="og:description" content={ogDescription}>
+{!noindex && <meta property="og:url" content={canonical}>}
+<meta property="og:image" content={ogUrl}>
+<meta property="og:image:width" content={String(og.w)}>
+<meta property="og:image:height" content={String(og.h)}>
+<meta property="og:locale" content={locale === 'bn' ? 'bn_BD' : 'en_GB'}>
+{alt && <>
+<link rel="alternate" hreflang="en" href={`https://barnochata.com${alt.en}`}>
+<link rel="alternate" hreflang="bn" href={`https://barnochata.com${alt.bn}`}>
+<link rel="alternate" hreflang="x-default" href={`https://barnochata.com${alt.en}`}>
+</>}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={ogTitle}>
+<meta name="twitter:description" content={ogDescription}>
+<meta name="twitter:image" content={ogUrl}>
+{robots && <meta name="robots" content={robots}>}
+<link rel="icon" href="/icons/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+{preload && <>
+<link rel="preload" as="image" type="image/avif" href={preload.small} media="(max-width:640px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href={preload.large} media={preload.desktop ? '(min-width:641px) and (max-width:1199px)' : '(min-width:641px)'} fetchpriority="high">
+</>}
+<Fragment set:html={ld} />
+<Fragment set:html={speculation} />
+<style is:inline set:html={css}></style>
+</head>
+<body>
+<a class="skip" href="#main">{t.skip}</a>
+<main id="main">
+<slot />
+</main>
+<footer>
+<div><p><b>{site.name}</b><br>{site.address}</p><p lang={locale === 'bn' ? undefined : 'bn'}>{site.address_bn}</p><p>{locale === 'bn' ? 'হোয়াটসঅ্যাপ' : 'WhatsApp'} <a href={homeWa} rel="noopener noreferrer">{site.whatsapp_display}</a></p><p>{t.phone} <a href={`tel:${site.call_primary_e164}`}>{site.call_primary_display}</a> · <a href={`tel:${site.call_backup_e164}`}>{site.call_backup_display}</a></p><p><a href={`mailto:${site.email}`}>{site.email}</a></p></div>
+<div><p lang={locale === 'bn' ? undefined : 'bn'}>{site.footer_bn}</p><p class="rating"><a href={site.maps} data-ev="reviews" rel="noopener noreferrer">{googleRating(locale)}</a></p><nav class="cap" aria-label={t.pagesLabel}>{footLinks.map((item) => <a href={item.href} aria-current={here === item.href ? 'page' : undefined}>{item.label}</a>)}</nav><nav class="cap" aria-label={t.more}>{planLinks[locale].map((item) => <a href={item.href} aria-current={here === item.href ? 'page' : undefined}>{item.label}</a>)}</nav><p><a href={site.facebook} rel="noopener noreferrer">{locale === 'bn' ? 'ফেসবুক' : 'Facebook'}</a> · <a href="/privacy/">{t.privacy}</a> · <a href="/terms/">{t.terms}</a>{other && <> · <a href={other} hreflang={t.switchLang} lang={t.switchLang}>{t.switchLabel}</a></>}</p></div>
+</footer>
+<nav class="thumb" aria-label={t.bookLabel}>
+<a href={`tel:${site.call_primary_e164}`}>{t.call}</a>
+<a class="wa" href={wa} rel="noopener noreferrer">{t.whatsappBar} <small lang={locale === 'bn' ? undefined : 'bn'}>মেসেজ করুন</small></a>
+</nav>
+<aside class="rail" aria-label={t.enquire}>
+<span><small>{railLabel}</small>{railText}</span>
+<a href={`tel:${site.call_primary_e164}`}>{t.call} {site.call_primary_display}</a>
+<a class="wa" href={wa} rel="noopener noreferrer">{t.enquireWa}</a>
+</aside>
+<script is:inline src="/site.js"></script>
+</body>
+</html>

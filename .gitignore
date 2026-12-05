@@ -1,0 +1,47 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.npmrc
+.pypirc
+
+# Dependencies and build junk
+node_modules/
+dist/
+.astro/
+.wrangler/
+.cache/
+.turbo/
+.parcel-cache/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+test-results/
+playwright-report/
+blob-report/
+*.tmp
+
+# Customer PII, orders, and mailing lists (kept local on purpose)
+01-shopify-export/customers/
+01-shopify-export/settings/Orders.csv
+01-shopify-export/settings/Draft Orders.csv
+01-shopify-export/settings/Activity.csv
+01-shopify-export/_original-zips/Export_2026-08-19_032234.zip
+**/Customers.csv
+
+# Preview build output (wrangler.preview.jsonc build step)
+dist-preview/

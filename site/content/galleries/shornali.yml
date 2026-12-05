@@ -1,0 +1,73 @@
+photos:
+  - id: h01
+    alt: "Shornali Private Cottage behind its own front garden and flower beds"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h02
+    alt: "Large covered veranda at Shornali with a bench looking over the garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h03
+    alt: "Shornali bedroom with doors to the living room and the balcony"
+    w: 400
+    h: 302
+    sw: 800
+    sh: 604
+  - id: h04
+    alt: "Double bedroom at Shornali with a sofa and wall TV"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h05
+    alt: "Dining table in the shared living and dining room at Shornali"
+    w: 400
+    h: 301
+    sw: 800
+    sh: 603
+  - id: h06
+    alt: "View from the Shornali veranda over the private garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h07
+    alt: "Hedged paths in the Shornali private garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h08
+    alt: "Lawn and trimmed trees in the Shornali private garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h09
+    alt: "Paved path between flowering hedges in the Shornali garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h10
+    alt: "Palm and pine trees over the Shornali garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h11
+    alt: "Brick path through the garden up to Shornali Private Cottage"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600
+  - id: h12
+    alt: "Shornali Private Cottage behind its flowering garden"
+    w: 400
+    h: 300
+    sw: 800
+    sh: 600

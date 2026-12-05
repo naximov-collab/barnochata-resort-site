@@ -1,0 +1,140 @@
+# /weekend/ and /bn/weekend/. Replaces the old Shopify post "weekend getaways near Dhaka"
+# (31,905 impressions in its last year), which now redirects here instead of /stay/.
+# Facts from the home page "hour by hour" list, content/grounds.yml and content/rooms/.
+# Weekend and seasonal prices on request (the owner, 16 Nov 2026).
+photo: forest
+og: forest
+en:
+  title: "Weekend Getaway near Dhaka | Barnochata Resort, Savar"
+  description: "A weekend getaway 40 minutes from Dhaka: a garden cottage, four meals, the swimming pool, the lake and ten acres of lawns in Ashulia. Nights from {stay_from}."
+  crumb: Weekend getaway
+  kw: "Weekend getaway near Dhaka · Zirabo, Ashulia, Savar"
+  h1: A weekend away, close to home
+  alt: The pool among tall trees at Barnochata
+  subject: "Weekend stay enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to book a weekend at Barnochata.\nDates: ____ to ____\nGuests: __ adults, __ children\nName:"
+  hero_price: "Nights from {stay_from} with four meals"
+  blocks:
+    - p: "No flight, no long drive: Barnochata is a ten-acre garden resort in Zirabo, Ashulia (Savar), about 40 minutes from central Dhaka and less from the airport. Arrive at lunchtime, spend the afternoon in the pool or by the lake, and be home the next day before lunch."
+    - h2: Your weekend, hour by hour
+    - prices:
+        - t: "{check_in}"
+          b: Check in
+          s: "A welcome drink on arrival."
+        - t: Lunch
+          b: Lunch from our kitchen
+          s: "Bhorta, biryani, fish and Thai dishes, with vegetables from our own garden. [The menu](/eat/)."
+        - t: Afternoon
+          b: The pool, the lake or the lawns
+          s: "Swim, walk the gardens, or sit by the lily pond."
+        - t: Evening
+          b: Evening snacks
+          s: "Then the pool lights come on in colour."
+        - t: Night
+          b: Barbecue dinner
+          s: "Included in every overnight stay."
+        - t: Morning
+          b: Breakfast
+          s: "On the lake platform when it's cool."
+        - t: "{check_out}"
+          b: Check out
+          s: "Back in Dhaka for the afternoon."
+    - h2: Things to do
+    - list:
+        - b: Swimming pool
+          s: "Gently sloping to 1.2 m, with a shallow pool for small children. [The pool](/pool/)."
+        - b: The lake
+          s: "One acre, with a viewing platform. Fishing in the wet season; migratory birds in winter."
+        - b: Fields and the old banyan
+          s: "Cricket, football, volleyball and badminton under a banyan hundreds of years old."
+        - b: Lilies and fountains
+          s: "A lily pond with stepping stones, and fountains among the gardens."
+        - b: Library, boutique and tea room
+          s: "A quiet library building, and handmade Bengali clothing and home pieces in the boutique."
+        - b: Cycling and fishing
+          s: "Can be arranged for a fee. [The grounds](/grounds/)."
+    - h2: Where to stay
+    - rooms: all
+    - note: "Every overnight stay includes welcome drinks and four meals: breakfast, lunch, evening snacks and a barbecue dinner. VAT included, 5% service charge extra. Weekend and seasonal prices are given on request. [Every price](/prices/)."
+    - h2: Only have a day?
+    - p: "Day-long packages run {hours}, every day, from {grounds} a person with meals and the pool. [Day-long packages](/day/)."
+    - h2: Good to know
+    - list:
+        - b: Who it suits
+          s: "[Families](/family/), [couples](/couples/) and [groups of friends](/picnic/)."
+        - b: Couples
+          s: "Couples show a marriage certificate or NID at check-in."
+        - b: Holding your dates
+          s: "A {deposit} deposit by bKash or in person. [Deposit and cancellation](/policies/)."
+        - b: Getting here
+          s: "By car, CNG or ride-hailing. [Directions](/location/)."
+  book:
+    h2: Book your weekend
+    p: "Tell us your dates and who is coming, and we'll tell you which cottages are free."
+bn:
+  title: "ঢাকার কাছে সাপ্তাহিক ছুটি কাটানোর রিসোর্ট | বর্ণচ্ছটা, সাভার"
+  description: "ঢাকা থেকে ৪০ মিনিটে আশুলিয়ায় সাপ্তাহিক ছুটি: বাগানঘেরা কটেজ, চার বেলার খাবার, সুইমিং পুল, লেক আর দশ একরের মাঠ। রাতে থাকা {stay_from} থেকে।"
+  crumb: সাপ্তাহিক ছুটি
+  kw: "ঢাকার কাছে উইকেন্ড ট্রিপ · জিরাবো, আশুলিয়া, সাভার"
+  h1: কাছেই একটি ছুটির সপ্তাহান্ত
+  alt: বর্ণচ্ছটার উঁচু গাছের মাঝে সুইমিং পুল
+  subject: "Weekend stay enquiry — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে সাপ্তাহিক ছুটিতে থাকতে চাই।\nতারিখ: ____ থেকে ____\nঅতিথি: __ জন বড়, __ জন শিশু\nনাম:"
+  hero_price: "চার বেলার খাবারসহ প্রতি রাত {stay_from} থেকে"
+  blocks:
+    - p: "লম্বা যাত্রা ছাড়াই ছুটি: জিরাবো, আশুলিয়ায় (সাভার) দশ একরের বাগানঘেরা রিসোর্ট বর্ণচ্ছটা, ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিট, বিমানবন্দর থেকে আরও কাছে। দুপুরে এসে বিকেলটা পুলে বা লেকের ধারে কাটান, পরদিন দুপুরের আগেই বাড়ি ফিরুন।"
+    - h2: ঘণ্টা ধরে আপনার ছুটি
+    - prices:
+        - t: "{check_in}"
+          b: চেক-ইন
+          s: "এসেই ওয়েলকাম ড্রিংক।"
+        - t: দুপুর
+          b: আমাদের রান্নাঘরের দুপুরের খাবার
+          s: "ভর্তা, বিরিয়ানি, মাছ আর থাই খাবার, নিজেদের বাগানের সবজি দিয়ে। [খাবারের তালিকা](/eat/)।"
+        - t: বিকেল
+          b: পুল, লেক অথবা মাঠ
+          s: "সাঁতার কাটুন, বাগানে হাঁটুন, অথবা শাপলা পুকুরের পাশে বসুন।"
+        - t: সন্ধ্যা
+          b: বিকেলের নাস্তা
+          s: "তারপর পুলে রঙিন আলো জ্বলে ওঠে।"
+        - t: রাত
+          b: বারবিকিউ ডিনার
+          s: "প্রতিটি রাতের প্যাকেজে আছে।"
+        - t: সকাল
+          b: সকালের নাস্তা
+          s: "ঠান্ডার দিনে লেকের প্ল্যাটফর্মে।"
+        - t: "{check_out}"
+          b: চেক-আউট
+          s: "বিকেলের আগেই ঢাকায়।"
+    - h2: যা করতে পারেন
+    - list:
+        - b: সুইমিং পুল
+          s: "ধীরে ধীরে ১.২ মিটার পর্যন্ত গভীর, ছোটদের জন্য আলাদা অগভীর পুল। [সুইমিং পুল](/bn/pool/)।"
+        - b: লেক
+          s: "এক একরের লেক, দেখার প্ল্যাটফর্মসহ। বর্ষায় মাছ ধরা; শীতে অতিথি পাখি।"
+        - b: মাঠ আর পুরোনো বটগাছ
+          s: "শতবর্ষী বটগাছের ছায়ায় ক্রিকেট, ফুটবল, ভলিবল আর ব্যাডমিন্টন।"
+        - b: শাপলা ও ফোয়ারা
+          s: "পা ফেলার পাথরসহ শাপলা পুকুর, বাগানজুড়ে ফোয়ারা।"
+        - b: লাইব্রেরি, বুটিক ও চা-ঘর
+          s: "নিরিবিলি আলাদা লাইব্রেরি ঘর, আর বুটিকে হাতে তৈরি বাঙালি পোশাক ও ঘর সাজানোর জিনিস।"
+        - b: সাইকেল চালানো ও মাছ ধরা
+          s: "আলাদা খরচে ব্যবস্থা করা যায়। [রিসোর্টের মাঠ](/grounds/)।"
+    - h2: কোথায় থাকবেন
+    - rooms: all
+    - note: "প্রতিটি রাতের প্যাকেজে থাকছে ওয়েলকাম ড্রিংক আর চার বেলার খাবার: সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর রাতে বারবিকিউ। দাম ভ্যাটসহ; ৫% সার্ভিস চার্জ আলাদা। সাপ্তাহিক ছুটি ও মৌসুমের দাম জানতে মেসেজ করুন। [সব দাম](/bn/prices/)।"
+    - h2: শুধু এক দিনের সময় আছে?
+    - p: "ডে-লং প্যাকেজ {hours}, প্রতিদিন, খাবার ও পুলসহ জনপ্রতি {grounds} থেকে। [ডে-লং প্যাকেজ](/bn/day/)।"
+    - h2: জেনে রাখুন
+    - list:
+        - b: কাদের জন্য
+          s: "[পরিবার](/bn/family/), [দম্পতি](/bn/couples/) আর [বন্ধুদের দল](/bn/picnic/)।"
+        - b: দম্পতিদের জন্য
+          s: "চেক-ইনের সময় বিবাহের সনদ অথবা জাতীয় পরিচয়পত্র (এনআইডি) দেখাতে হবে।"
+        - b: তারিখ নিশ্চিত করা
+          s: "{deposit} অগ্রিম বিকাশে বা সরাসরি। [অগ্রিম ও বাতিলের নিয়ম](/policies/)।"
+        - b: যেভাবে আসবেন
+          s: "গাড়ি, সিএনজি বা রাইড-শেয়ারিংয়ে। [পথনির্দেশ](/bn/location/)।"
+  book:
+    h2: আপনার ছুটি বুক করুন
+    p: "তারিখ আর কারা আসছেন জানিয়ে দিন, আমরা জানাব কোন কটেজ খালি আছে।"

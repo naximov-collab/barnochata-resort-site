@@ -1,0 +1,15 @@
+---
+import type { PhotoSet } from '../lib/content';
+interface Props { photo: PhotoSet; alt: string; defer?: boolean }
+const { photo, alt, defer = false } = Astro.props;
+const thumb = photo.thumb;
+const card = photo.card;
+const mid = photo.mid;
+const srcset = [`${thumb.src} ${thumb.w}w`, mid && `${mid.src} ${mid.w}w`, `${card.src} ${card.w}w`].filter(Boolean).join(", ");
+const sizes = '(min-width:900px) 220px, 96px';
+---
+{defer ? (
+  <img data-src={thumb.src} data-srcset={srcset} data-sizes={sizes} alt={alt} width={card.w} height={card.h}>
+) : (
+  <img src={thumb.src} srcset={srcset} sizes={sizes} alt={alt} width={card.w} height={card.h} loading="lazy">
+)}

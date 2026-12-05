@@ -1,0 +1,43 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Book from '../components/Book.astro';
+import { site, photo, pageWa, heroPreload } from '../lib/content';
+import { resortSchema, crumbs } from '../lib/schema';
+const pool = photo('pool');
+const wa = pageWa('location');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Directions', path: '/location/' }];
+---
+<Layout
+  title="Directions to Barnochata Resort | Zirabo, Ashulia, Savar"
+  description="Yarpur, Zirabo, Ashulia, Savar, Dhaka. About 40 minutes from central Dhaka and less from Hazrat Shahjalal Airport. Open the pin in Google Maps."
+  path="/location/"
+  preload={heroPreload(pool)}
+  jsonld={[resortSchema(false), crumbs(trail)]}
+  wa={wa}
+>
+<Hero photo={pool} alt="The pool under tall trees at Barnochata" short trail={trail} enquire={wa}>
+<h1 class="stair"><span class="kw">Directions to Barnochata Resort, Savar</span> Getting to Zirabo, Ashulia</h1>
+</Hero>
+<section>
+<p class="after">{site.address}</p>
+<p class="after" lang="bn">{site.address_bn}</p>
+<p class="after">About 40 minutes from central Dhaka, and less from Hazrat Shahjalal Airport (DAC), depending on traffic.</p>
+<p class="after" lang="bn">{site.location_bn}</p>
+<p class="maplink"><a class="btn line" href={site.maps} rel="noopener noreferrer">Open in Google Maps</a></p>
+<p class="note">Pin {site.lat}, {site.lng}. Phones answer {site.phone_hours}.</p>
+<h2 class="h2">Before you set off</h2>
+<ul class="guide">
+<li><b>Staying the night</b><span>Check-in {site.check_in}, check-out {site.check_out}.</span></li>
+<li><b>Coming for the day</b><span>Day-long packages run {site.day_hours}, every day. <a href="/day/">Day prices</a>.</span></li>
+<li><b>From the airport</b><span>Less than 40 minutes from Hazrat Shahjalal Airport (DAC). Transfers for staying guests, on request.</span></li>
+<li><b>By car, CNG or ride-hailing</b><span>Come straight to the resort. There is parking for cars and buses.</span></li>
+<li><b>Need the route?</b><span>Call <a href={`tel:${site.call_primary_e164}`}>{site.call_primary_display}</a> ({site.phone_hours}) or WhatsApp <a href={wa} rel="noopener noreferrer">{site.whatsapp_display}</a>.</span></li>
+</ul>
+<p class="after" lang="bn">{site.location_more_bn}</p>
+</section>
+<Book wa={wa} subject="Directions enquiry — Barnochata">
+<h2 class="h2">Ask for the route</h2>
+<p class="after">Airport transfers for staying guests, on request. Ask when you book.</p>
+</Book>
+</Layout>

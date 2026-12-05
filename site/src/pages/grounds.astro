@@ -1,0 +1,84 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import Book from '../components/Book.astro';
+import DesktopImg from '../components/DesktopImg.astro';
+import { grounds, photo, pageWa, heroPreload } from '../lib/content';
+import { desktopSet } from '../lib/desktop';
+import { crumbs } from '../lib/schema';
+const banyan = photo('banyan');
+// Tablets and desktops: the 16:10 hero files, cropped to the 4:3 frame, so 1.2x the frame width.
+// Phones (<600px) keep the 480px card file.
+const wideSizes = '(min-width: 900px) min(576px, 52.8vw), calc((100vw - 36px) * 1.2)';
+const wa = pageWa('grounds');
+const trail = [{ name: 'Home', path: '/' }, { name: 'Grounds', path: '/grounds/' }];
+---
+<Layout
+  ogPhoto="banyan"
+  title={grounds.seo_title}
+  description={grounds.seo_description}
+  path="/grounds/"
+  preload={heroPreload(banyan)}
+  jsonld={[crumbs(trail)]}
+  wa={wa}
+>
+<Hero photo={banyan} alt="The old banyan shading the lawn" short trail={trail} enquire={wa}>
+<h1 class="stair"><span class="kw">Nature resort near Dhaka · lake, gardens and pool</span> Ten acres of grounds</h1>
+</Hero>
+<section>
+<p class="after">{grounds.intro}</p>
+<p class="after" lang="bn">{grounds.intro_bn}</p>
+<div class="places">
+{grounds.sections.map((section: { title: string; title_bn?: string; body: string; photo?: string; alt?: string }) => {
+  const fresh = section.photo ? desktopSet('grounds', section.photo) : undefined;
+  const existing = section.photo && !fresh ? photo(section.photo) : undefined;
+  const mobile = fresh ? fresh.variants.filter((variant) => variant.w <= fresh.mobileMax) : [];
+  const portrait = Boolean(fresh && fresh.nativeH > fresh.nativeW);
+  if (fresh && mobile[0]) {
+    return (
+      <figure class:list={['place', 'has-photo', portrait && 'portrait']}>
+        <DesktopImg
+          alt={section.alt || section.title}
+          fallback={{ src: mobile[0].webp, w: mobile[0].w, h: mobile[0].h }}
+          variants={fresh.variants}
+          mobileMax={fresh.mobileMax}
+          sizes="100vw"
+          desktopSizes="480px"
+          class={portrait ? 'shot tall' : 'shot wide frame'}
+        />
+        <figcaption>
+          <h2 class="sub">{section.title}{section.title_bn ? <> <span lang="bn">{section.title_bn}</span></> : null}</h2>
+          <p>{section.body}</p>
+        </figcaption>
+      </figure>
+    );
+  }
+  if (existing) {
+    return (
+      <figure class="place has-photo">
+        <picture>
+          <source media="(min-width: 600px)" type="image/avif" srcset={[`${existing.hero.avif} ${existing.hero.w}w`, `${existing.hero.avifLarge} ${existing.hero.largeW}w`, ...(existing.desktop ?? []).map((v) => `${v.avif} ${v.w}w`)].join(', ')} sizes={wideSizes}>
+          <source media="(min-width: 600px)" type="image/webp" srcset={[`${existing.card.src} ${existing.card.w}w`, `${existing.hero.webp} ${existing.hero.w}w`, `${existing.hero.webpLarge} ${existing.hero.largeW}w`, ...(existing.desktop ?? []).map((v) => `${v.webp} ${v.w}w`)].join(', ')} sizes={wideSizes}>
+          <img class="frame shot" src={existing.card.src} alt={section.alt || section.title} width={existing.card.w} height={existing.card.h} loading="lazy" decoding="async">
+        </picture>
+        <figcaption>
+          <h2 class="sub">{section.title}{section.title_bn ? <> <span lang="bn">{section.title_bn}</span></> : null}</h2>
+          <p>{section.body}</p>
+        </figcaption>
+      </figure>
+    );
+  }
+  return (
+    <div class="place text">
+      <h2 class="sub">{section.title}{section.title_bn ? <> <span lang="bn">{section.title_bn}</span></> : null}</h2>
+      <p>{section.body}</p>
+    </div>
+  );
+})}
+</div>
+</section>
+<Book wa={wa} subject="Grounds enquiry — Barnochata">
+<h2 class="h2">Plan a day out</h2>
+<p class="after">Office days, family days and festival gatherings: tell us the date and the size of the group.</p>
+</Book>
+</Layout>

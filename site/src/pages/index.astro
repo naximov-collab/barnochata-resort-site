@@ -1,0 +1,117 @@
+---
+import Layout from '../components/Layout.astro';
+import Hero from '../components/Hero.astro';
+import CottageImg from '../components/CottageImg.astro';
+import { site, rooms, photo, bdt, taka, day, homeWa, mailLink, heroPreload, googleRating } from '../lib/content';
+import Reviews from '../components/Reviews.astro';
+import { resortSchema } from '../lib/schema';
+const pool = photo('pool');
+const restaurant = photo('restaurant');
+const forest = photo('forest');
+// Desktop: three equal columns, at most 400px each (see home.css). The 800/1100 files are 16:10,
+// cropped to 4:3 by object-fit, so ask for 1.2x the column width. Tablets get the sharper files too.
+const chapSizes = '(min-width: 1424px) 480px, (min-width: 900px) calc((100vw - 144px) * 0.4), calc((100vw - 36px) * 1.2)';
+const logos = [
+  ['1', 'PRAN-RFL', 100, 61],
+  ['2', 'Unilever', 68, 68],
+  ['3', 'Prime Bank', 100, 67],
+  ['4', 'Meghna Group', 100, 53],
+  ['5', 'Daffodil University', 68, 68],
+  ['6', 'Navana Group', 100, 44],
+  ['7', 'Dutch-Bangla Bank', 100, 56],
+  ['8', 'Bashundhara Group', 68, 68],
+  ['9', 'Walton', 100, 48],
+  ['a', 'Bank Asia', 68, 68],
+] as const;
+---
+<Layout
+  home
+  title="Barnochata Resort near Dhaka | Cottages & Day-Long, Savar"
+  description={`A 10-acre family garden resort in Zirabo, Ashulia (Savar), 40 minutes from Dhaka. Cottages from ${bdt(Math.min(...rooms.map((room) => room.price_bdt)))} with four meals; day-long packages from ${bdt(day.grounds_only.price_bdt)}.`}
+  ogTitle="Barnochata Resort · Ten acres of garden, 40 minutes from Dhaka"
+  ogDescription="Seven cottages, a pool, a lake and a Bangla kitchen in Zirabo, Savar. Overnight stays with four meals from BDT 10,500, and day-long packages. Book on WhatsApp."
+  path="/"
+  jsonld={[resortSchema(true)]}
+  preload={heroPreload(pool, pool.portrait!.avif)}
+>
+<Hero photo={pool} alt="The pool under tall trees at Barnochata" portrait>
+<h1 class="stair"><span class="kw">Garden resort near Dhaka · Zirabo, Ashulia, Savar</span> Ten acres of garden</h1>
+<p class="cap hero-price">Stays from {bdt(site.price_from)} with four meals · Day visits from {taka(day.grounds_only.price_bdt)}</p>
+<p class="lede">A family estate turned garden resort in Zirabo, Ashulia: seven cottages, a pool, a lake and a kitchen that cooks Bangla favourites. About 40 minutes from central Dhaka, and less from the airport.
+<span lang="bn">{site.footer_bn}</span></p>
+</Hero>
+<div class="facts cap"><span>7 cottages</span><span>4 meals included</span><span>Stays from {bdt(site.price_from)}</span><a href="/day/">Day packages</a><span>40 min from Dhaka</span><a href={site.maps} data-ev="reviews" rel="noopener noreferrer">{googleRating()}</a></div>
+<nav class="quick" aria-label="Quick actions">
+<a href={homeWa} rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>WhatsApp</a>
+<a href={`tel:${site.call_primary_e164}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>Call</a>
+<a href={site.maps} rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-6.2-6-11a6 6 0 0 1 12 0c0 4.8-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>Directions</a>
+<a href="#deposit"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12"/><path d="M3 10h18"/></svg>Deposit</a>
+</nav>
+<section id="stay">
+<h2 class="h2">Our cottages &amp; rooms</h2>
+<p class="after">Every overnight stay includes welcome drinks and four meals: breakfast, lunch, evening snacks and a barbecue dinner. Families, couples and groups each have a cottage that suits them.</p>
+<p class="after" lang="bn">{site.home_bn}</p>
+<ol class="index">
+{rooms.map((room) => (
+<li><a href={`/stay/${room.slug}/`}><span class="n">{String(room.order).padStart(2, '0')}</span><span class="nm">{room.list_title || room.title}{room.title_bn ? <> <span lang="bn">{room.title_bn}</span></> : null}<small>{room.line}</small><span class="pr">{bdt(room.price_bdt)}</span></span><CottageImg photo={photo(room.photo)} alt={room.alt} /></a></li>
+))}
+</ol>
+<p class="note">{site.service_note} {site.child_note} {site.couples_note}</p>
+</section>
+<section class="day" id="day">
+<h2 class="h2">Your stay, hour by hour</h2>
+<p class="after">What every overnight package includes.</p>
+<ol class="tl">
+<li><time>12:00</time><div><b>Check in</b><span>Welcome drink on arrival</span></div></li>
+<li><time>Lunch</time><div><b>Lunch</b><span>From our kitchen</span></div></li>
+<li><time>Evening</time><div><b>Evening snacks</b><span>Then the pool, the lake or the lawns</span></div></li>
+<li><time>Night</time><div><b>Barbecue dinner</b><span></span></div></li>
+<li><time>Morning</time><div><b>Breakfast</b><span></span></div></li>
+<li><time>11:00</time><div><b>Check out</b><span></span></div></li>
+</ol>
+</section>
+<section id="daylong">
+<h2 class="h2">Just for the day</h2>
+<p class="after">Day-long packages, 9am to 6pm, seven days a week. Made for family days out, friends' get-togethers and office day trips from Dhaka.</p>
+<p class="after" lang="bn">{site.day_bn}</p>
+<ol class="tl">
+<li><strong class="t">৳999</strong><div><b>Grounds &amp; pool</b><span>Per person, no room</span></div></li>
+<li><strong class="t">৳7,500</strong><div><b>Day room</b><span>Mitali; cottages and suites from ৳8,000</span></div></li>
+<li><strong class="t">৳3,000</strong><div><b>Group day</b><span>Per person: Shornali for up to 20, Mitali up to 10 per room</span></div></li>
+</ol>
+<p class="note">Includes welcome drinks and fresh fruit, breakfast, lunch, afternoon snacks, 90 minutes in the pool and the playground. Children under 3 free; ages 3–10 get 20% off. <a href="/day/">Full day-package prices</a>. Planning a group? <a href="/corporate/">Office day outs</a> and <a href="/picnic/">picnics</a>.</p>
+</section>
+<section id="grounds">
+<h2 class="h2">The grounds &amp; the table</h2>
+<p class="after">Lawns, a one-acre lake with a viewing platform, two playing fields under a centuries-old banyan, and an organic kitchen garden behind the restaurant.</p>
+<div class="chap">
+<figure id="eat"><a href="/eat/"><picture><source media="(min-width: 600px)" type="image/avif" srcset={`${restaurant.hero.avif} 800w, ${restaurant.hero.avifLarge} 1100w`} sizes={chapSizes}><source media="(min-width: 600px)" type="image/webp" srcset={`${restaurant.card.src} 480w, ${restaurant.hero.webp} 800w, ${restaurant.hero.webpLarge} 1100w`} sizes={chapSizes}><img src={restaurant.card.src} alt="The restaurant at Barnochata" width={restaurant.card.w} height={restaurant.card.h} loading="lazy"></picture><figcaption>Restaurant<h3>Bhorta, biryani, Thai and the barbecue</h3>Seats up to 60, cooked to order, with vegetables from our own garden.</figcaption></a></figure>
+<figure><a href="/pool/"><picture><source media="(min-width: 600px)" type="image/avif" srcset={`${forest.hero.avif} 800w, ${forest.hero.avifLarge} 1100w`} sizes={chapSizes}><source media="(min-width: 600px)" type="image/webp" srcset={`${forest.card.src} 480w, ${forest.hero.webp} 800w, ${forest.hero.webpLarge} 1100w`} sizes={chapSizes}><img src={forest.card.src} alt="Pool among the trees" width={forest.card.w} height={forest.card.h} loading="lazy"></picture><figcaption>Swimming pool<h3>A gently sloping pool to 1.2 m, and a shallow one for little ones</h3>Changing rooms, lockers and showers alongside; coloured lights at dusk.</figcaption></a></figure>
+<figure><a href="/gallery/"><img src="/i/h.webp" alt="The two-storey house with a red roof" width="400" height="533" loading="lazy"><figcaption>Gallery<h3>The two-storey house with a red roof</h3></figcaption></a></figure>
+</div>
+</section>
+<Reviews />
+<div class="trust">Trusted by teams from
+<div>
+{logos.map(([id, name, w, h]) => <img src={`/i/l/${id}.webp`} alt={name} width={w} height={h} loading="lazy">)}
+</div>
+</div>
+<section class="book" id="book">
+<div class="wrap">
+<div id="visit">
+<h2 class="h2">How to book</h2>
+<ol class="steps" id="deposit">
+<li>Message us on WhatsApp with your dates and number of guests.</li>
+<li>We confirm which cottage is free.</li>
+<li>Pay a 50% deposit by bKash (merchant {site.bkash}) to hold the date. Cards are accepted at the resort.</li>
+</ol>
+<p lang="bn">{site.book_bn}</p>
+</div>
+<div class="btns">
+<a class="btn" href={homeWa} rel="noopener noreferrer">WhatsApp {site.whatsapp_display}</a>
+<a class="btn ghost" href={mailLink('Booking enquiry — Barnochata')}>{site.email}</a>
+<p class="tels">Or call, {site.phone_hours}: <a href={`tel:${site.call_primary_e164}`}>{site.call_primary_display}</a> · <a href={`tel:${site.call_backup_e164}`}>{site.call_backup_display}</a></p>
+</div>
+</div>
+</section>
+</Layout>

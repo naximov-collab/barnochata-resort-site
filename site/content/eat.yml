@@ -1,0 +1,99 @@
+seo_title: "Restaurant at Barnochata, Savar | Bhorta, Biryani & BBQ"
+seo_description: "Our restaurant seats up to 60 and cooks to order: Bangla bhorta, biryani and tehari, pitha, Chinese and Thai, and a barbecue. Vegetables from our own garden."
+intro: "Our kitchen cooks to order, with Bangla favourites (bhorta, biryani, tehari, morog polao, beef bhuna and duck bhuna), Chinese and Thai, and a barbecue in the evening. The chillies, beans, cabbage, cauliflower, carrots and potatoes come from the garden behind the kitchen, grown without chemical pesticides. Up to 60 seats, and room service to the cottages."
+intro_bn: খাঁটি বাংলা রান্না, ভর্তা-ভাত থেকে বিরিয়ানি, সাথে চাইনিজ, থাই আর সন্ধ্যায় বারবিকিউ।
+day_note: Coming for the day? Lunch is part of every day-long package.
+menus:
+  - id: bangla
+    title: Bangla
+    groups:
+      - id: rice
+        title: Rice & Biryani
+        dishes:
+          - Plain Rice (2 persons)
+          - Plain Pulao (2 persons)
+          - Chicken Biryani (1 person)
+          - Morog Polao (1 person)
+          - Beef Tehari (1 person)
+      - id: fish
+        title: Fish & Meat
+        dishes:
+          - Roasted Whole Mutton/Grilled
+          - Whole Roast Chicken
+          - Whole Fish Grilled/BBQ
+          - Barnochata Special Beef Bhuna (Per Person 200 Gms)
+          - Barnochata Special Mutton Razala (Per Person 200 Gms)
+          - Chef Special Duck Bhuna (Per Person 200 Gms)
+          - Chef Local Chicken (Per Person 200 Gms)
+          - Small Fish Curry
+          - Rui Fish Fry/Dopiaza (1 pc)
+          - Porota/Luchi (2 pcs)
+      - id: bhorta
+        title: Bhorta
+        dishes:
+          - Tomato Bhorta (Two Persons)
+          - Chapa Shutki Bhorta (Two Persons)
+          - Til Bhorta (Two Persons)
+          - Kalojira Bhorta (Two Persons)
+          - Chingri Bhorta (Two Persons)
+          - Tiki Fish Bhorta (Two Persons)
+      - id: pitha
+        title: Sweets & Pitha
+        dishes:
+          - Chitoi Pitha (1 pc)
+          - Vapa Pitha (1 pc)
+          - Fuska/Chotpoti (1 plate)
+          - Reshmi Jalip (6 pcs)
+          - Cup Yogurt (1 cup)
+          - Pudding (1 pc)
+          - Traditional Sweet (1 cup)
+  - id: chinese
+    title: Chinese & Thai
+    groups:
+      - id: starters
+        title: Starters
+        dishes:
+          - Thai Chicken Cashew Nut Salad
+          - Spring Roll Chicken/Vegetable (6pcs)
+          - Fried Wonton (4pcs)
+          - Fried Fish Finger (6pcs)
+          - French Fries
+          - Chicken Nuggets (8 pcs)
+      - id: soups
+        title: Soups
+        dishes:
+          - Thai Soup Clear or Thick
+          - Special Thai Soup Thick
+          - Special Corn Soup
+          - Chicken Corn Soup
+          - Thai Mixed Vegetable Soup
+      - id: grill
+        title: From the grill
+        dishes:
+          - BBQ Grilled Chicken (Per Person)
+          - Thai Grilled King Prawn (Per 200 Gms)
+          - BBQ Grilled Coral Fish 1kg
+      - id: mains
+        title: Mains
+        dishes:
+          - Spring Fried Chicken
+          - Thai Fried Chicken
+          - Masala Chicken
+          - Chicken Chili Onion
+          - Beef Chili Onion
+          - Thai Chicken with Green Chili
+      - id: vegetables
+        title: Vegetables
+        dishes:
+          - Thai Vegetable with Chicken or Prawn
+          - Mixed Vegetable
+          - Thai Vegetable Satay
+      - id: rice-noodles
+        title: Rice & Noodles
+        dishes:
+          - Thai Special Fried Rice
+          - Thai Vegetable Fried Rice
+          - Chicken Fried Rice
+          - Egg Fried Rice
+          - Mixed Chow Mein
+          - Chicken Chow Mein

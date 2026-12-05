@@ -1,0 +1,103 @@
+# /pool/ and /bn/pool/. Written for "swimming pool resort near Dhaka" searches (Search Console,
+# Nov 2025 to Nov 2026: about 4,700 impressions a year on "swimming pool" wording, which no page
+# used before). Facts from content/grounds.yml, content/day.yml and content/rooms/shymoli-dipali*;
+# pool open in the daytime and not supervised (the owner, 16 Nov 2026). No cottage has a private pool,
+# so the page says so rather than chase "private pool" searches.
+photo: pool
+og: forest
+en:
+  title: "Swimming Pool Resort near Dhaka from {grounds_bdt} | Barnochata"
+  description: "A swimming pool for adults and a shallow kids' pool, 40 minutes from Dhaka in Savar. Day-long from {grounds} a person with meals, or stay beside the pool."
+  crumb: Swimming pool
+  kw: "Resort with a swimming pool near Dhaka · Savar, Ashulia"
+  h1: A swimming pool under the trees
+  alt: The swimming pool under tall trees at Barnochata
+  subject: "Swimming pool day — Barnochata"
+  wa: "আসসালামু আলাইকুম, I would like to come to Barnochata for a pool day.\nDate: ____\nGuests: __ adults, __ children\nName:"
+  hero_price: "Pool days from {grounds} a person, with meals · {hours}"
+  blocks:
+    - p: "Barnochata's swimming pool sits among tall trees in a ten-acre garden in Zirabo, Ashulia (Savar), about 40 minutes from central Dhaka. Come for the day or stay the night: either way the pool is included."
+    - h2: The pool
+    - list:
+        - b: One pool for the whole family
+          s: "It slopes gently to 1.2 m, so adults and children can share it."
+        - b: A shallow pool for little ones
+          s: "Separate from the main pool, for small children."
+        - b: Changing rooms, lockers and showers
+          s: "Right beside the pool, with sun loungers and big umbrellas."
+        - b: Coloured lights after sunset
+          s: "The pool is lit in colour in the evening."
+        - b: Open in the daytime
+          s: "The pool is not supervised, so please keep children with you."
+    - h2: Swim for the day
+    - p: "The day-long package is {hours}, every day. It includes 90 minutes in the pool, welcome drinks and fresh fruit, breakfast, lunch, afternoon snacks and the playground."
+    - prices:
+        - t: "{grounds}"
+          b: Grounds and pool
+          s: "Per person, no room."
+        - t: "{day_room_from}"
+          b: With a room for the day
+          s: "Day use of a room from {day_room_from} to {day_room_to}."
+    - note: "Children under 3 free; ages 3–10 get 20% off. [All day-long prices](/day/)."
+    - h2: Stay beside the pool
+    - rooms: [shymoli-dipali]
+    - note: "Shymoli and Dipali are 24 m² suites with private balconies looking over the pool, and the barbecue close by. Every overnight stay, in any cottage, includes the pool and four meals. [All cottages](/stay/)."
+    - h2: Pool questions
+    - faq:
+        - q: Does Barnochata have a swimming pool for children?
+          a: "Yes. The main pool slopes to 1.2 m so children can share it with adults, and there is a separate shallow pool for little ones. Please stay with your children: the pool is not supervised."
+        - q: Can I use the pool without staying the night?
+          a: "Yes. The day-long package is {grounds} a person with meals and 90 minutes in the pool, {hours}."
+        - q: Do any cottages have a private pool?
+          a: "No. The pool is shared by all guests. Shymoli and Dipali are the cottages right beside it, with balconies over the water."
+  book:
+    h2: Book a pool day
+    p: "Tell us the date and how many adults and children are coming."
+bn:
+  title: "ঢাকার কাছে সুইমিং পুলসহ রিসোর্ট, {grounds} থেকে | বর্ণচ্ছটা"
+  description: "ঢাকা থেকে ৪০ মিনিটে সাভারে বড়দের সুইমিং পুল আর ছোটদের অগভীর পুল। খাবারসহ ডে-লং জনপ্রতি {grounds} থেকে, অথবা পুলের পাশের স্যুটে রাতে থাকুন।"
+  crumb: সুইমিং পুল
+  kw: "ঢাকার কাছে সুইমিং পুলসহ রিসোর্ট · সাভার, আশুলিয়া"
+  h1: গাছের ছায়ায় সুইমিং পুল
+  alt: বর্ণচ্ছটার উঁচু গাছের নিচে সুইমিং পুল
+  subject: "Swimming pool day — Barnochata"
+  wa: "আসসালামু আলাইকুম, বর্ণচ্ছটা রিসোর্টে সুইমিং পুলসহ একটি দিন কাটাতে চাই।\nতারিখ: ____\nঅতিথি: __ জন বড়, __ জন শিশু\nনাম:"
+  hero_price: "সুইমিং পুলসহ দিন জনপ্রতি {grounds} থেকে, খাবারসহ · {hours}"
+  blocks:
+    - p: "জিরাবো, আশুলিয়ায় (সাভার) দশ একরের বাগানে উঁচু গাছের মাঝে বর্ণচ্ছটার সুইমিং পুল, ঢাকা শহরের কেন্দ্র থেকে প্রায় ৪০ মিনিটের পথ। দিনের জন্য আসুন বা রাতে থাকুন, দুই প্যাকেজেই পুল আছে।"
+    - h2: সুইমিং পুল
+    - list:
+        - b: পুরো পরিবারের জন্য একটি পুল
+          s: "ধীরে ধীরে ১.২ মিটার পর্যন্ত গভীর, তাই বড় আর ছোটরা একসঙ্গে নামতে পারে।"
+        - b: ছোটদের অগভীর পুল
+          s: "ছোট শিশুদের জন্য আলাদা একটি পুল।"
+        - b: চেঞ্জিং রুম, লকার ও শাওয়ার
+          s: "পুলের ঠিক পাশে, সঙ্গে সান লাউঞ্জার আর বড় ছাতা।"
+        - b: সন্ধ্যায় রঙিন আলো
+          s: "সূর্য ডোবার পর পুলে রঙিন আলো জ্বলে।"
+        - b: দিনের বেলা খোলা
+          s: "পুলে কোনো তত্ত্বাবধায়ক থাকেন না, তাই শিশুদের সঙ্গে থাকুন।"
+    - h2: দিনের জন্য সাঁতার
+    - p: "ডে-লং প্যাকেজ {hours}, প্রতিদিন। এতে থাকছে ৯০ মিনিট সুইমিং পুল, ওয়েলকাম ড্রিংক ও তাজা ফল, সকালের নাস্তা, দুপুরের খাবার, বিকেলের নাস্তা আর শিশুদের খেলার জায়গা।"
+    - prices:
+        - t: "{grounds}"
+          b: শুধু মাঠ ও পুল
+          s: "জনপ্রতি, রুম ছাড়া।"
+        - t: "{day_room_from}"
+          b: দিনের জন্য রুমসহ
+          s: "দিনের জন্য রুম {day_room_from} থেকে {day_room_to}।"
+    - note: "৩ বছরের কম বয়সীদের চার্জ নেই; ৩–১০ বছর বয়সীদের ২০% ছাড়। [ডে-লং প্যাকেজের সব দাম](/bn/day/)।"
+    - h2: পুলের পাশে রাত কাটান
+    - rooms: [shymoli-dipali]
+    - note: "Shymoli ও Dipali ২৪ বর্গমিটারের স্যুট, ব্যক্তিগত বারান্দা থেকে পুল দেখা যায়, পাশেই বারবিকিউ। যেকোনো কটেজে রাতে থাকলে পুল আর চার বেলার খাবার প্যাকেজেই থাকে। [সব কটেজ](/bn/stay/)।"
+    - h2: পুল নিয়ে প্রশ্ন
+    - faq:
+        - q: বর্ণচ্ছটায় কি শিশুদের জন্য সুইমিং পুল আছে?
+          a: "হ্যাঁ। মূল পুল ১.২ মিটার পর্যন্ত ধীরে ধীরে গভীর, তাই শিশুরা বড়দের সঙ্গে নামতে পারে; ছোটদের জন্য আলাদা অগভীর পুলও আছে। পুলে তত্ত্বাবধায়ক থাকেন না, তাই শিশুদের সঙ্গে থাকুন।"
+        - q: রাতে না থেকে কি পুল ব্যবহার করা যায়?
+          a: "হ্যাঁ। ডে-লং প্যাকেজ জনপ্রতি {grounds}, খাবার আর ৯০ মিনিট সুইমিং পুলসহ, {hours}।"
+        - q: কোনো কটেজে কি প্রাইভেট পুল আছে?
+          a: "না। পুলটি সব অতিথির জন্য। Shymoli ও Dipali কটেজ ঠিক পুলের পাশে, বারান্দা থেকে পানি দেখা যায়।"
+  book:
+    h2: সুইমিং পুলসহ দিন বুক করুন
+    p: "তারিখ আর কতজন বড় ও শিশু আসছেন জানিয়ে দিন।"

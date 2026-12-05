@@ -1,0 +1,27 @@
+{
+  "name": "barnochata",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/images.mjs && node scripts/desktop.mjs",
+    "desktop": "node scripts/desktop.mjs",
+    "redirects": "node scripts/redirects.mjs",
+    "prebuild": "node scripts/redirects.mjs",
+    "build": "astro build && node scripts/csp.mjs",
+    "check": "node scripts/check.mjs",
+    "dev": "node scripts/images.mjs && node scripts/desktop.mjs && node scripts/redirects.mjs && astro dev",
+    "preview": "node scripts/serve.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "astro": "^7.4.8",
+    "sharp": "^0.35.5",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.65.0",
+    "wrangler": "^4.46.0"
+  }
+}
